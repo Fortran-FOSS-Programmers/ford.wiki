@@ -1,0 +1,13 @@
+The simplest way to install FORD is using [pip](https://pip.pypa.io/en/latest/).
+This can be done with the command
+
+    sudo pip install ford
+
+Pip will automatically handle all dependencies for you. If
+you do not have administrative rights on the computer where you want to produce
+documentation, pip will allow you to install FORD and its dependencies in a
+[virtualenv](https://virtualenv.pypa.io/en/latest/) located somewhere in
+your home directory.
+
+If you prefer, you can install all of those dependencies manually and clone
+FORD from Github. Place FORD somewhere in your PYTHONPATH.
