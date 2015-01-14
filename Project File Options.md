@@ -1,0 +1,121 @@
+You can specify various options and information for your project in the
+meta-data of your project file. Quoting from the
+[Markdown Meta-Data](https://pythonhosted.org/Markdown/extensions/meta_data.html)
+page:
+
+> Meta-data consists of a series of keywords and values defined at the beginning of a markdown document like this:
+>
+> <pre>Title:   My Document<br>Summary: A brief description of my document.<br>Authors: Waylan Limberg<br>         John Doe<br>Date:    October 2, 2007<br>blank-value: <br>base_url: http://example.com
+>
+>This is the first paragraph of the document.</pre>
+>The keywords are case-insensitive and may consist of letters, numbers, underscores and dashes and must end with a colon. The values consist of anything following the colon on the line and may even be blank.
+>
+>If a line is indented by 4 or more spaces, that line is assumed to be an additional line of the value for the previous keyword. A keyword may have as many lines as desired. \[Note that these **must** be spaces and not tabs.\]
+>
+>The first blank line ends all meta-data for the document. Therefore, the first line of a document must not be blank. All meta-data is stripped from the document prior to any further processing by Markdown.
+
+The options which can be specified in the meta-data are listed below. Defaults
+are included in the description, if they exist.
+
+####project
+The name of this project. (_default:_ Fortran Project)
+####summary
+A summary of the description of your project. If present
+it will be printed in a "Jumbotron" element at the top of the documentation
+index page. This will be processed by Markdown before being used.
+####project\_url
+The URL at which the documentation will be available. If
+left blank then relative URLs will be used for links. (_default:_ blank,
+i.e. relative links)
+####project\_dir
+The directory where the source-files are to be
+found for this project. This must not be a subdirectory of the output\_dir (see
+below). (_default:_ ./src)
+####output\_dir
+The directory where the project output will be placed.
+**Any content already present there will be deleted.** (_default:_ ./doc)
+####media\_dir
+A directory containing any images or other content which
+you will use or link to in your documentation. This will be placed at the root
+of your documentation file-tree, with the name "media". To link to this
+content from the index (i.e. from the description and summary provided in the
+project file) you would use `./media/<file-name>`, while it would be
+`../media/<file-name>` from anywhere else.
+####md\_base\_dir
+The directory relative to which any "included" Markdown
+files' paths are specified. (_default:_ directory containing the project
+file.)
+####css
+The path to a custom style-sheet which can be used to modify the
+appearance of the output.
+####md\_extension
+The name of any Markdown extensions which you wish to be used
+when parsing your documentation. For example, 'markdown.etensions.toc'. Note
+that Markdown-Extra, CodeHilite, and Meta-Data are loaded by default.
+####extensions
+File extensions which will be read by FORD for documentation. Each extension
+must be on its own line. (_default:_ f90, f95, f03, f08)
+####exclude
+A source file which should not be read. Each excluded file
+must be on its own line. Provide only the file name, not the full path.
+####docmark
+The symbol(s) following an exclaimation mark which
+designates that a comment contains documentation. For excample, if the docmark
+was `>`, comments would then be designated by `!>`.
+The docmark can be
+anything you like, as long as it does not contain something which (ordinarily)
+has special meaning for regular expressions. Thus, `*`, `+`, and `?`
+would not be valid and would yield incorrect results. (_default:_ `!`)
+####display
+How much documentation should be printed. Options are
+'public', 'private', 'protected', or any combination of those three. Each
+choice must be on its own line. (_default:_ 'public' and 'protected')
+####version
+The version name/number of your project.
+####year
+The year to display in the copyright notice. (_default:_ the current year)
+####project\_github
+The URL of the Github repository for this project.  
+####project\_bitbucket
+The URL of the BitBucket repository for this project.
+####favicon
+The path to a custom favicon which will be used by the HTML
+documentation. If left blank, it will default to an icon for FORD.
+####project\_sourceforge
+The Sourceforge repository for this project.  
+####project\_download
+A URL from which to download the source or
+binaries for this project.
+####project\_website
+The homepage for this project.
+####author
+The name of the person(s) or organization who wrote this project.
+####author\_description
+A brief description of the author. You could provide biographical details or
+links to other work, for example. This will be processed by Markdown before
+being used.
+####author\_pic
+A picture of or avatar for the author.
+####github
+The author's Github page.
+####bitbucket
+The author's BitBucket page.
+####facebook
+The author's Facebook profile.
+####twitter
+The author's Twitter.
+####google\_plus
+The author's Google+
+####linkedin
+The author's LinkedIn profile.
+####email
+The author's email address.
+####website
+The author's website.
+
+---------------------------------------------------------------------------
+
+Project file options will be overriden by [[Command Line Options]].See
+[./example-project-file.md](https://github.com/cmacmackin/ford/blob/master/example-project-file.md)
+for a sample project file.
+
