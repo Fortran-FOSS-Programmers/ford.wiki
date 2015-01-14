@@ -3,11 +3,11 @@ This can be done with the command
 
     sudo pip install ford
 
-Pip will automatically handle all [dependencies|Dependencies] for you. If
+Pip will automatically handle all [[dependencies|Dependencies]] for you. If
 you do not have administrative rights on the computer where you want to produce
 documentation, you can install FORD and its dependencies in a
 [virtualenv](https://virtualenv.pypa.io/en/latest/) located somewhere in
 your home directory.
 
-If you prefer, you can install all of those [dependencies|Dependencies] manually and clone
+If you prefer, you can install all of those [[dependencies|Dependencies]] manually and clone
 FORD from Github. Place FORD somewhere in your PYTHONPATH.
