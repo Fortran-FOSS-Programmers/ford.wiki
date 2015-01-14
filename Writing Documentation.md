@@ -3,8 +3,8 @@ you want to document. Normally it would either be a program or a library. Each
 project will have its own
 [Markdown](http://daringfireball.net/projects/markdown/syntax) file which
 contains a description of the project. For details on some of the non-Markdown syntax
-which can be used with FORD, see below. Various options (see below for a
-description) can be specified in this file, such as where to look for your
+which can be used with FORD, see below. Various [[options|Project File Options]] 
+can be specified in this file, such as where to look for your
 projects source files, where to output the documentation, and information about
 the author. See
 [./example-project-file.md](https://github.com/cmacmackin/ford/blob/master/example-project-file.md)
@@ -74,7 +74,7 @@ Please note that legacy Fortran (fixed-form code) is not supported at this
 time. If anyone would like to contribute the necessary modifications to
 ./ford/reader.py to convert fixed-form syntax into free-form, it should not be
 difficult (see the approach taken by
-[f90doc](http://erikdemaine.org/software/f90doc/)). However, it is not a
+[f90doc](http://erikdemaine.org/software/f90doc/). However, it is not a
 priority for me right now (since I regard fixed-form Fortran as an
 abomination which should be wiped from the face of this Earth).
 
@@ -91,7 +91,7 @@ which will provide syntax highlighting for any code fragments you place in your
 documentation
 and [Meta-Data](https://pythonhosted.org/Markdown/extensions/meta_data.html).
 The latter is used internally as a way for the user to provide extra information
-to and/or customize the behaviour of FORD. Information on providing meta-data 
+to and/or customize the behaviour of FORD (see [[Documentation Meta-Data]]). Information on providing meta-data 
 and what types of data FORD will look for can be found in the next section.
 
 
