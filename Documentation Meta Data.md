@@ -1,4 +1,3 @@
-###Meta-Data in Documentation
 When documenting your source files you can provide meta-data at the top of an
 item's documentation. Meta-data is specified in the same way as in the
 [[project file|Project File Options]]. There can not be any other documentation
