@@ -108,25 +108,22 @@ document. For more details on that feature, see the
 
 
 ## Special Environments
-You can insert LaTeX into your documentation, which will be rendered by
-[MathJax](http://docs.mathjax.org). Inline math is designated by \\( &hellip; \\),
-math displayed on its own line is indicated by $$ &hellip; $$ or \\[ &hellip; \\],
-and a numbered equation is designated by \\begin{equation} &hellip;
-\\end{equation}. Inline math will not be displayed with the traditional
-$ &hellip; $, as there is too much risk that dollar signs used elsewhere will be
-misinterpreted. You can refer back to number equations as you would in a LaTeX
-document. For more details on that feature, see the
-[MathJax Documentation](http://docs.mathjax.org/en/latest/tex.html#automatic-equation-numbering).
-
+Much like in Doxygen, you can use a ``@note`` environment to place the succeeding
+documentation into a special boxed paragraph. This syntax may be used at any location
+in the documentation comment and it will include as the note's contents anything until
+the end of the paragraph. Other environments which behave the same way are ``@warning``,
+``@todo``, and ``@bug``. Note that these designations are case-insensitive (which, as
+Fortran programmers, we're all used to). If these environments are used within
+the first paragraph of something's documentation and you do not manually specify
+a summary, then the environment will be included in the summary of your
+documentation. If you do not want this to occur, just place the environment
+in a paragraph of its own.
 
 ## "Include" Capabilities
-You can insert LaTeX into your documentation, which will be rendered by
-[MathJax](http://docs.mathjax.org). Inline math is designated by \\( &hellip; \\),
-math displayed on its own line is indicated by $$ &hellip; $$ or \\[ &hellip; \\],
-and a numbered equation is designated by \\begin{equation} &hellip;
-\\end{equation}. Inline math will not be displayed with the traditional
-$ &hellip; $, as there is too much risk that dollar signs used elsewhere will be
-misinterpreted. You can refer back to number equations as you would in a LaTeX
-document. For more details on that feature, see the
-[MathJax Documentation](http://docs.mathjax.org/en/latest/tex.html#automatic-equation-numbering).
-
+FORD uses my [Markdown-Include](https://github.com/cmacmackin/markdown-include)
+extension. The syntax ``{{file-name.md}}`` in any of your documentation will be replaced
+by the contents of file-name.md. This will be the first thing done when processing
+Markdown, and thus all Markdown syntax within file-name.md will be processed correctly.
+You can nest these include statments as many times as you like. All file paths are
+evaluated relative to the directory containing the project file, unless set to do
+otherwise.
