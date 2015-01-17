@@ -121,7 +121,7 @@ in a paragraph of its own.
 
 ## "Include" Capabilities
 FORD uses my [Markdown-Include](https://github.com/cmacmackin/markdown-include)
-extension. The syntax ``{{file-name.md}}`` in any of your documentation will be replaced
+extension. The syntax ``{!file-name.md!}`` in any of your documentation will be replaced
 by the contents of file-name.md. This will be the first thing done when processing
 Markdown, and thus all Markdown syntax within file-name.md will be processed correctly.
 You can nest these include statments as many times as you like. All file paths are
