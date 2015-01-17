@@ -3,6 +3,7 @@
  - [[About]]
  - [[Capabilities]]
  - [[Disclaimer]]
+ - [[ChangeLog]]
  - [[ToDo]]
 
 ###Installation
