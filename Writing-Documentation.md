@@ -18,7 +18,7 @@ In modern (post 1990) Fortran, comments are indicated by an exclamation mark
 (!). FORD will ignore a normal comment like this. However, comments with two
 exclamation marks (!!) are interpreted as documentation and will be captured
 for inclusion in the output. If desired, the character(s) designating
-documentation can be changed (see below). FORD documentation must come
+documentation can be changed (see below). By default, FORD documentation comes
 _after_ whatever it is that you are documenting, either at the end of the line
 or on a subsequent line. This was chosen because it was felt it is easier to
 make your documentation readable from within the source-code this way. This
@@ -66,9 +66,12 @@ end subroutine feed_pets
 ```
 
 in the opinion of this author, especially with regards to the list of arguments.
-Unfortunately, if you disagree, it is unlikely that there will ever be a switch
-available to change this behaviour, as it would require a drastic rewrite of
-large parts of the structure of the code.
+Since version 1.0.0 it is now possible to place documentation before the code
+which it is documenting. To do so, specify in the meta-data of your project file
+`predocmark: >` (or whatever it is you want to use to indicate preceding 
+documentation). In the first line of your proceding documentation, use 
+`!>` rather than the usual `!!`. This can be used on all lines of the
+preceding documentation if desired, but this is not necessary.
 
 Please note that legacy Fortran (fixed-form code) is not supported at this
 time. If anyone would like to contribute the necessary modifications to
