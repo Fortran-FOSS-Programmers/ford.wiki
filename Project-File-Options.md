@@ -61,11 +61,19 @@ must be on its own line. Provide only the file name, not the full path.
 ####docmark
 The symbol(s) following an exclaimation mark which
 designates that a comment contains documentation. For excample, if the docmark
-was `>`, comments would then be designated by `!>`.
-The docmark can be
+was `>`, comments would then be designated by `!>`. The docmark can be
 anything you like, as long as it does not contain something which (ordinarily)
 has special meaning for regular expressions. Thus, `*`, `+`, and `?`
 would not be valid and would yield incorrect results. (_default:_ `!`)
+####predocmark
+The symbol(s) following an exclaimation mark which
+designates that a comment contains documentation preceding the code which
+it is documenting. For excample, if the docmark
+was `>`, comments would then be designated by `!>`. The docmark can be
+anything you like, as long as it does not contain something which (ordinarily)
+has special meaning for regular expressions. Thus, `*`, `+`, and `?`
+would not be valid and would yield incorrect results. It should also not be
+the same as your regular docmark.
 ####display
 How much documentation should be printed. Options are
 'public', 'private', 'protected', or any combination of those three. Each
