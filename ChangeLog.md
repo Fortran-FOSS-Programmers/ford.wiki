@@ -1,3 +1,9 @@
+##Version 1.0.0
+
+- Formal adoption of semantic versioning. The API, as described here, should now be considered stable.
+- Ability to specify documentation preceding the code which it is documenting (thanks to [mrestelli](https://github.com/mrestelli) for contributing that improvement).
+- Small bug fixes.
+
 ##Version 0.5
 
 - Fixed a problem in reader.py which caused it to split lines even if
