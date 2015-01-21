@@ -1,6 +1,10 @@
-##Version 1.0.2
-
-- Fixed a regression where FORD was looking for any included markdown files relative to where it was being run, rather than relative to the project file.
+##Version 1.1.0
+- Added support for Python3 (thanks to [Jacob Williams](https://github.com/jacobwilliams) for implementing
+  this)
+- Added a `-V`/`--version` option to the command line interface, so that you can check which version of FORD
+  is installed.
+- Fixed a regression where FORD was looking for any included markdown files relative to where it was being
+  run, rather than relative to the project file.
 
 ##Version 1.0.1
 
