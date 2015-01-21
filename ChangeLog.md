@@ -1,3 +1,7 @@
+##Version 1.0.1
+
+- Fixed a bug which was causing FORD to crash in some circumstances when handling abstract interfaces. This bug would likely have also been present for the handling of interfaces to non-module procedures.
+
 ##Version 1.0.0
 
 - Formal adoption of semantic versioning. The API, as described here, should now be considered stable.
