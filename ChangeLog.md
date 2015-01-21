@@ -1,3 +1,7 @@
+##Version 1.0.2
+
+- Fixed a regression where FORD was looking for any included markdown files relative to where it was being run, rather than relative to the project file.
+
 ##Version 1.0.1
 
 - Fixed a bug which was causing FORD to crash in some circumstances when handling abstract interfaces. This bug would likely have also been present for the handling of interfaces to non-module procedures.
