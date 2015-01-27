@@ -26,9 +26,13 @@ one then you will need to do it in the project file.
 File extensions which will be read by FORD for documentation.
 (_default:_ f90, f95, f03, f08)
 ####`-w`/`--warn`
-Print warnings for every undocumented item encountered. (**Warning:** This feature is not yet available in the version of Ford hosted on PyPI)
+Print warnings for every undocumented item encountered.
+(**Warning:** This feature is not yet available in the version of Ford hosted on PyPI. It can
+only be downloaded from Github at this time.)
 ####`--no-warn`
-Do not print warnings for every undocumented item encountered. This is the default behaviour. (**Warning:** This feature is not yet available in the version of Ford hosted on PyPI)
+Do not print warnings for every undocumented item encountered. This is the default behaviour. 
+(**Warning:** This feature is not yet available in the version of Ford hosted on PyPI. It can
+only be downloaded from Github at this time.)
 ####project\_file
 The file containing a description of your project and various settings
 for FORD.
