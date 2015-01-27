@@ -58,6 +58,11 @@ must be on its own line. (_default:_ f90, f95, f03, f08)
 ####exclude
 A source file which should not be read. Each excluded file
 must be on its own line. Provide only the file name, not the full path.
+####warn
+If present, with some value provided, Ford will print warning messages for any 
+undocumented items which it encounters. (**Warning:** This feature is not yet 
+available in the version of Ford hosted on PyPI. It can only be downloaded from
+Github at this time.)
 ####docmark
 The symbol(s) following an exclaimation mark which
 designates that a comment contains documentation. For excample, if the docmark
