@@ -29,8 +29,6 @@ things which I'd like to do at some point include:
   a page hierarchy.
 - Improve the sidebar for source files so that it will link to the items that it
   lists.
-- Improve the way procedures are handled as arguments. In particular, allow
-  any abstract interface which was used as a template to be visible somehow.
 
 Things which ideally I would do, but are not currently on the radar include:
 
