@@ -1,0 +1,5 @@
+##Version 4.1
+
+- Fixed a problem in reader.py which caused it to split lines even if
+  semi-colons were within strings.
+- 

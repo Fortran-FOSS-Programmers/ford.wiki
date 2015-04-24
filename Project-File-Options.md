@@ -28,9 +28,10 @@ The URL at which the documentation will be available. If
 left blank then relative URLs will be used for links. (_default:_ blank,
 i.e. relative links)
 ####project\_dir
-The directory where the source-files are to be
-found for this project. This must not be a subdirectory of the output\_dir (see
-below). (_default:_ ./src)
+The directories where the source-files are to be
+found for this project. These must not be a subdirectory of the output\_dir (see
+below). Multiple directories can be listed, each on their own line.
+(_default:_ ./src)
 ####output\_dir
 The directory where the project output will be placed.
 **Any content already present there will be deleted.** (_default:_ ./doc)
@@ -54,7 +55,7 @@ when parsing your documentation. For example, 'markdown.etensions.toc'. Note
 that Markdown-Extra, CodeHilite, and Meta-Data are loaded by default.
 ####extensions
 File extensions which will be read by FORD for documentation. Each extension
-must be on its own line. (_default:_ f90, f95, f03, f08)
+must be on its own line. (_default:_ f90, f95, f03, f08, F90, F95, F03, F08)
 ####exclude
 A source file which should not be read. Each excluded file
 must be on its own line. Provide only the file name, not the full path.
