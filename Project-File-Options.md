@@ -58,6 +58,9 @@ must be on its own line. (_default:_ f90, f95, f03, f08)
 ####exclude
 A source file which should not be read. Each excluded file
 must be on its own line. Provide only the file name, not the full path.
+####extra\_vartypes
+Any extra types of variables which FORD should look for. This can be useful when 
+using, for example, the PETSc library. Each variable type must be on its own line.
 ####warn
 If present, with some value provided, Ford will print warning messages for any 
 undocumented items which it encounters. (**Warning:** This feature is not yet 
