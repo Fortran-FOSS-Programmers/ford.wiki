@@ -30,8 +30,6 @@ option may be repeated to specify multiple extensions.
 Print warnings for every undocumented item encountered.
 ####`--no-warn`
 Do not print warnings for every undocumented item encountered. This is the default behaviour. 
-(**Warning:** This feature is not yet available in the version of Ford hosted on PyPI. It can
-only be downloaded from Github at this time.)
 ####project\_file
 The file containing a description of your project and various settings
 for FORD.
