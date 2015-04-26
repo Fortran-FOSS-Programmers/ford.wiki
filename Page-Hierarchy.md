@@ -52,4 +52,4 @@ to them (e.g. links to images) can also be relative.
 
 ## Example
 An example of how pages are displayed within the documentation FORD produces is given below.
-![FORD page hierarchy output.](./pages-example)
+![FORD page hierarchy output.](./pages-example.png)
