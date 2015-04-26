@@ -46,7 +46,7 @@ files' paths are specified. (_default:_ directory containing the project
 file.)
 ####page_dir
 A directory containing markdown files to be processed into individuals pages
-within the documentation. See [[Page Hierarchy]] for details.
+within the documentation. See [[Writing Pages]] for details.
 ####css
 The path to a custom style-sheet which can be used to modify the
 appearance of the output.
