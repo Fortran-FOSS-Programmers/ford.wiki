@@ -10,6 +10,7 @@
 - Added `|url|` and `|media|` macros
 - Added ability to produce a page hierarchy, not linked to any particular source code
 - Added ability to recognize implicitly declared arguments
+- Added F90, F95, F03, F08 to list of default extensions to scan
 
 ##Version 1.1.0
 - Added support for Python3 (thanks to [Jacob Williams](https://github.com/jacobwilliams) for implementing
