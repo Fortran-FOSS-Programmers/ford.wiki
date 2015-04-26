@@ -130,3 +130,8 @@ Markdown, and thus all Markdown syntax within file-name.md will be processed cor
 You can nest these include statments as many times as you like. All file paths are
 evaluated relative to the directory containing the project file, unless set to do
 otherwise.
+
+## Macros
+FORD features two macros to make it easier to provide intradocumentation links. These are `|url|` which gets replaced by the [project URL](https://github.com/cmacmackin/ford/wiki/Project-File-Options#project_url), and `|media|`, which gets replaced by the (absolute) path to the 
+[media direcotry](https://github.com/cmacmackin/ford/wiki/Project-File-Options#media_dir).
+in the output.
