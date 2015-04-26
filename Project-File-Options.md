@@ -25,8 +25,8 @@ it will be printed in a "Jumbotron" element at the top of the documentation
 index page. This will be processed by Markdown before being used.
 ####project\_url
 The URL at which the documentation will be available. If
-left blank then relative URLs will be used for links. (_default:_ blank,
-i.e. relative links)
+left blank then relative URLs will be used for links. This can be used within
+any documentation with the macro ``|url|``. (_default:_ blank, i.e. relative links)
 ####project\_dir
 The directories where the source-files are to be
 found for this project. These must not be a subdirectory of the output\_dir (see
@@ -38,14 +38,15 @@ The directory where the project output will be placed.
 ####media\_dir
 A directory containing any images or other content which
 you will use or link to in your documentation. This will be placed at the root
-of your documentation file-tree, with the name "media". To link to this
-content from the index (i.e. from the description and summary provided in the
-project file) you would use `./media/<file-name>`, while it would be
-`../media/<file-name>` from anywhere else.
+of your documentation file-tree, with the name "media". The URL of this
+directory can be accessed within your documentation using the macro ``|media|``.
 ####md\_base\_dir
 The directory relative to which any "included" Markdown
 files' paths are specified. (_default:_ directory containing the project
 file.)
+####page_dir
+A directory containing markdown files to be processed into individuals pages
+within the documentation. See [[Page Hierarchy]] for details.
 ####css
 The path to a custom style-sheet which can be used to modify the
 appearance of the output.
@@ -58,7 +59,7 @@ File extensions which will be read by FORD for documentation. Each extension
 must be on its own line. (_default:_ f90, f95, f03, f08, F90, F95, F03, F08)
 ####exclude
 A source file which should not be read. Each excluded file
-must be on its own line. Provide only the file name, not the full path.
+must be on its own line. Provide only the file-name, not the full path.
 ####extra\_vartypes
 Any extra types of variables which FORD should look for. This can be useful when 
 using, for example, the PETSc library. Each variable type must be on its own line.
