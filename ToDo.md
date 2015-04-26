@@ -21,12 +21,6 @@ things which I'd like to do at some point include:
 - Add the ability to recognize the use of intrinsic modules
 - Add the ability to allow for ``only`` statements when loading modules and for
   renaming module procedures when loading them.
-- Add the ability for users to write pages. These pages would provide information
-  about the software as a whole and not about a specific portion of the code. For
-  example, they could describe the overall control-flow of the program, provide
-  a ToDo list, provide a ChangeLog, or be a place to describe the math 
-  being done by the code. Ideally there would also be the ability to construct
-  a page hierarchy.
 - Improve the sidebar for source files so that it will link to the items that it
   lists.
 
