@@ -13,7 +13,7 @@
 ###Use
  - [[Writing Documentation]]
  - [[Documentation Meta Data]]
- - [[Page Hierarchy]]
+ - [[Writing Pages]]
  - [[Running Ford]]
  - [[Limitations]]
 
