@@ -18,10 +18,11 @@ In modern (post 1990) Fortran, comments are indicated by an exclamation mark
 (!). FORD will ignore a normal comment like this. However, comments with two
 exclamation marks (!!) are interpreted as documentation and will be captured
 for inclusion in the output. If desired, the character(s) designating
-documentation can be changed (see below). By default, FORD documentation comes
-_after_ whatever it is that you are documenting, either at the end of the line
-or on a subsequent line. This was chosen because it was felt it is easier to
-make your documentation readable from within the source-code this way. This
+documentation [can be changed](https://github.com/cmacmackin/ford/wiki/Project-File-Options#docmark).
+By default, FORD documentation comes _after_ whatever it is that you are documenting,
+either at the end of the line or on a subsequent line. This was chosen because it was
+felt it is easier to make your documentation readable from within the source-code this
+way. This
 
 ```fortran
 subroutine feed_pets(cats, dogs, food, angry)
@@ -67,9 +68,10 @@ end subroutine feed_pets
 
 in the opinion of this author, especially with regards to the list of arguments.
 Since version 1.0.0 it is now possible to place documentation before the code
-which it is documenting. To do so, specify in the meta-data of your project file
+which it is documenting. To do so, specify in the meta-data of your 
+[project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options)
 `predocmark: >` (or whatever it is you want to use to indicate preceding 
-documentation). In the first line of your proceding documentation, use 
+documentation). In the first line of your preceding documentation, use 
 `!>` rather than the usual `!!`. This can be used on all lines of the
 preceding documentation if desired, but this is not necessary.
 
@@ -77,7 +79,7 @@ Please note that legacy Fortran (fixed-form code) is not supported at this
 time. If anyone would like to contribute the necessary modifications to
 ./ford/reader.py to convert fixed-form syntax into free-form, it should not be
 difficult (see the approach taken by
-[f90doc](http://erikdemaine.org/software/f90doc/). However, it is not a
+[f90doc](http://erikdemaine.org/software/f90doc/)). However, it is not a
 priority for me right now (since I regard fixed-form Fortran as an
 abomination which should be wiped from the face of this Earth).
 
@@ -119,8 +121,8 @@ the end of the paragraph. Other environments which behave the same way are ``@wa
 Fortran programmers, we're all used to). If these environments are used within
 the first paragraph of something's documentation and you do not manually specify
 a summary, then the environment will be included in the summary of your
-documentation. If you do not want this to occur, just place the environment
-in a paragraph of its own.
+documentation. If you do not want it included, just place the environment
+in a new paragraph of its own.
 
 ## "Include" Capabilities
 FORD uses my [Markdown-Include](https://github.com/cmacmackin/markdown-include)
@@ -133,5 +135,5 @@ otherwise.
 
 ## Macros
 FORD features two macros to make it easier to provide intradocumentation links. These are `|url|` which gets replaced by the [project URL](https://github.com/cmacmackin/ford/wiki/Project-File-Options#project_url), and `|media|`, which gets replaced by the (absolute) path to the 
-[media direcotry](https://github.com/cmacmackin/ford/wiki/Project-File-Options#media_dir)
+[media directory](https://github.com/cmacmackin/ford/wiki/Project-File-Options#media_dir)
 in the output.
