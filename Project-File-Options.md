@@ -82,6 +82,40 @@ anything you like, as long as it does not contain something which (ordinarily)
 has special meaning for regular expressions. Thus, `*`, `+`, and `?`
 would not be valid and would yield incorrect results. It should also not be
 the same as your regular docmark.
+####docmark_alt
+The symbol(s) following an exclaimation mark which
+designate that the following set of comments, until the end of the block, are all
+documentation. This mark needs only to be used at the beginning of the block,
+after which all regular comments will be treated as documentation. For excample,
+if the docmark was `>`, comments would then be designated by `!>`. An example of
+such a block of documentation is provided.
+```fortran
+!#
+!  This is an example. 
+!  Here is another line of comments.
+!  
+!  History
+! ----------
+!  * 1/1/2000 Created
+
+subroutine blah()
+
+end subroutine blah
+```
+The docmark_alt can be
+anything you like, as long as it does not contain something which (ordinarily)
+has special meaning for regular expressions. Thus, `*`, `+`, and `?`
+would not be valid and would yield incorrect results. It should not be the same symbol as any other docmarks. (**This feature is currently only available on the GitHub version of FORD and not the PyPI version.**)
+####predocmark_alt
+The symbol(s) following an exclaimation mark which
+designate the start of a block of documentation preceding the code which
+it is documenting and that all further comments within this block will be
+treated as documentation. For excample, if the predocmark_alt
+was `>`, comments would then be designated by `!>`. The docmark can be
+anything you like, as long as it does not contain something which (ordinarily)
+has special meaning for regular expressions. Thus, `*`, `+`, and `?`
+would not be valid and would yield incorrect results. It should also not be
+the same as any other docmarks. (**This feature is currently only available on the GitHub version of FORD and not the PyPI version.**)
 ####display
 How much documentation should be printed. Options are
 'public', 'private', 'protected', or any combination of those three. Each
