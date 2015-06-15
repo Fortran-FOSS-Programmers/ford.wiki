@@ -23,6 +23,8 @@ things which I'd like to do at some point include:
   renaming module procedures when loading them.
 - Improve the sidebar for source files so that it will link to the items that it
   lists.
+- Add support for submodules, coarrays, and any other Fortran 2008 features
+  which require it.
 
 Things which ideally I would do, but are not currently on the radar include:
 
