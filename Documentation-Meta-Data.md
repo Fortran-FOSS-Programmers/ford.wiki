@@ -53,7 +53,7 @@ what items to display documentation for. Options are 'public', 'private', 'prote
 within this item should have its documentation displayed (although the item's own documentation
 will still be displayed). The option 'none' is ignored in  source files. Options will
 be inherited by any contents of this item.
-###display
+####source
 Overrides the global source settings specified in the [project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#source). If 'true',
 then the source code for this item will be displayed at the bottom of its page of
 documentation. Note that this only applies for procedures, programs, and derived
