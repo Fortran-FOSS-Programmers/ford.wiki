@@ -12,6 +12,9 @@ metadata:
 - __author__: the author of the page (_optional_)
 - __date__: the date the page was written (_optional_)
 
+[Links](https://github.com/cmacmackin/ford/wiki/Writing-Documentation#links) to the 
+documentation can be used in the same was as from within the documentation.
+
 ##Hierarchy
 It is possible to have subpages, nested to an arbitrary level. This is achieved using the directory
 hierarchy within `page_dir`. Each directory represents a page and all of its subpages. The page
