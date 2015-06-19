@@ -104,7 +104,7 @@ end subroutine blah
 The docmark_alt can be
 anything you like, as long as it does not contain something which (ordinarily)
 has special meaning for regular expressions. Thus, `*`, `+`, and `?`
-would not be valid and would yield incorrect results. It should not be the same symbol as any other docmarks. (**This feature is currently only available on the GitHub version of FORD and not the PyPI version.**)
+would not be valid and would yield incorrect results. It should not be the same symbol as any other docmarks.
 ####predocmark_alt
 The symbol(s) following an exclaimation mark which
 designate the start of a block of documentation preceding the code which
@@ -114,11 +114,25 @@ was `>`, comments would then be designated by `!>`. The docmark can be
 anything you like, as long as it does not contain something which (ordinarily)
 has special meaning for regular expressions. Thus, `*`, `+`, and `?`
 would not be valid and would yield incorrect results. It should also not be
-the same as any other docmarks. (**This feature is currently only available on the GitHub version of FORD and not the PyPI version.**)
+the same as any other docmarks.
 ####display
 How much documentation should be printed. Options are
 'public', 'private', 'protected', or any combination of those three. Each
-choice must be on its own line. (_default:_ 'public' and 'protected')
+choice must be on its own line. If 'none' is present, then nothing will be
+displayed other than the programs, mnodules, and procedures contained within
+source files (i.e. procedures within modules will not be displayed). These
+choice can be overridden for a specific item using the
+[documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#display),
+and those settings will be inherited by any items they contain.
+(_default:_ 'public' and 'protected')
+####source
+If set to 'true', then the syntax-highlighted source code will be displayed at the bottom of the
+documentation page for each procedure, program, and derived type. This behaviour can be overridden
+for a given item using the 
+[documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#source).
+FORD may not be able to extract the source code in all cases; see
+[here](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#source)
+for details. (_default:_ 'true')
 ####version
 The version name/number of your project.
 ####year
