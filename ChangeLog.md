@@ -1,3 +1,22 @@
+##Version 2.1.0
+- Added support for [linking](https://github.com/cmacmackin/ford/wiki/Writing-Documentation#links)
+  to other parts of the documentation. 
+- Introduced option to include a procedure's, derived type's, or programs's
+  syntax-highlighted source code at the bottom of its documentation page.
+  Can be specified [globally](https://github.com/cmacmackin/ford/wiki/Project-File-Options#source)
+  and [overridden](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#source)
+  for specific items.
+- Added option to change what will be displayed for a particular portion of
+  a project. Also added a 'none' option to
+  [display settings](https://github.com/cmacmackin/ford/wiki/Project-File-Options#display),
+  causing all contents of an item to be hidden.
+- Created new way of specifying documentation. This allows a special docmark
+  to be designated which indicates that all comments in the following block
+  should be counted as documentation. This can apply for comments 
+  [before](https://github.com/cmacmackin/ford/wiki/Project-File-Options#predocmark_alt)
+  or [after](https://github.com/cmacmackin/ford/wiki/Project-File-Options#docmark_alt)
+  whatever item is to be documented.
+
 ##Version 2.0.0
 - Altered the CLI so that the Python argparse help message is more accurate
 - Added support for extra variable types (useful when software uses certain libraries)
