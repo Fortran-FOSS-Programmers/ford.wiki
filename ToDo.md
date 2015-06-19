@@ -14,15 +14,11 @@ things which I'd like to do at some point include:
   in any of the output).
 - Add the option for users to specify a Creative Commons license for their
   documentation, which will be inserted into the page footer.
-- Make it possible to override the display options within a particular
-  part of the code and/or for an individual item within the code.
 - Provide an option to force all (non-string) text which is captured to be
   lower case.
 - Add the ability to recognize the use of intrinsic modules
 - Add the ability to allow for ``only`` statements when loading modules and for
   renaming module procedures when loading them.
-- Improve the sidebar for source files so that it will link to the items that it
-  lists.
 - Add support for submodules, coarrays, and any other Fortran 2008 features
   which require it.
 
