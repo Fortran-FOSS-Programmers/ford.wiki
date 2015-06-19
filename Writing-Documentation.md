@@ -139,8 +139,6 @@ FORD features two macros to make it easier to provide intradocumentation links. 
 in the output.
 
 ## Links
-**WARNING:** On GitHub only; not yet available on PyPI.
-
 In addition to conventional Markdown links, FORD provides its own syntax for linking to other
 parts of the documentation. The general syntax for this is `[[a(b):c(d)]]` where the different letters represent:
 
