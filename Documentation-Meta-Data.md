@@ -55,7 +55,7 @@ will still be displayed). The option 'none' is ignored in  source files. Options
 be inherited by any contents of this item.
 ####source
 Overrides the global source settings specified in the [project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#source). If 'true',
-then the source code for this item will be displayed at the bottom of its page of
+then the syntax-highlighted source code for this item will be displayed at the bottom of its page of
 documentation. Note that this only applies for procedures, programs, and derived
 types. Further note that FORD will not be able to extract the source code
 if the name of the item is on a different line from the type of item or is
