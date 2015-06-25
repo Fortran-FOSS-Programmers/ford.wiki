@@ -2,8 +2,8 @@ The command-line interface is given below:
 
 ```
 usage: ford [-h] [-d PROJECT_DIR] [-p PAGE_DIR] [-o OUTPUT_DIR] [-s CSS]
-            [--exclude EXCLUDE] [--exclude_dir EXCLUDE_DIR] [-e EXTENSIONS]
-            [-m MACRO] [-w] [--no-warn] [-V]
+            [--exclude EXCLUDE] [--exclude_dir EXCLUDE_DIR]
+            [-e EXTENSIONS] [-m MACRO] [-w] [--no-warn] [-V]
             project_file
 ```
 
