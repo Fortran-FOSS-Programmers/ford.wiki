@@ -3,6 +3,9 @@ It stands for FORtran Documenter. As you may know, "to ford" refers to
 crossing a river (or other body of water). It does not, in this context, refer
 to any company or individual associated with cars.
 
+This manual provides information for version 3.0.0. Much of the information may
+also be true for earlier versions, but no guarantees are provided.
+
 ##Some Projects Using FORD
 
 - [FLAP](https://github.com/szaghi/FLAP)
