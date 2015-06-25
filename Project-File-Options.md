@@ -72,7 +72,7 @@ will be passed through the standard C preprocessor used by gfortran/gcc before b
 for documentation. However, any source code displayed in the documentation will be taken
 from the unprocessed file. This feature requires gfortran to be installed on the
 system. (_default:_ true)
-####macros
+####macro
 Macros to be provided to the C preprocessor when applying it to source files. Can take the form
 `mac-name` or `mac-name=mac-value`. Each macro must appear on its own line.
 ####warn
