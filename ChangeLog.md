@@ -12,6 +12,7 @@
 - predocmark, docmark_alt, and predocmark_alt now have the default values of `>`, `*`, and `#`,
   respectively.
 - Improved support for parsing type-bound procedures.
+
 ##Version 2.1.0
 - Added support for [linking](https://github.com/cmacmackin/ford/wiki/Writing-Documentation#links)
   to other parts of the documentation. 
