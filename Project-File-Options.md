@@ -58,36 +58,44 @@ that Markdown-Extra, CodeHilite, and Meta-Data are loaded by default.
 File extensions which will be read by FORD for documentation. Each extension
 must be on its own line. (_default:_ f90, f95, f03, f08, F90, F95, F03, F08)
 ####exclude
-A source file which should not be read. Each excluded file
+Source files which should not be included in documentation. Each excluded file
 must be on its own line. Provide only the file-name, not the full path.
+####exclude_dir
+Directories whose contents should not be included in documentation. Each excluded
+directory must be on its own line. Provide only the directory name.
 ####extra\_vartypes
 Any extra types of variables which FORD should look for. This can be useful when 
 using, for example, the PETSc library. Each variable type must be on its own line.
+####preprocess
+If set to 'true', then any files with extensions in which all letters are upper case
+will be passed through the standard C preprocessor used by gfortran/gcc before being parsed
+for documentation. However, any source code displayed in the documentation will be taken
+from the unprocessed file. This feature requires gfortran to be installed on the
+system. (_default:_ true)
+####macros
+Macros to be provided to the C preprocessor when applying it to source files. Can take the form
+`mac-name` or `mac-name=mac-value`. Each macro must appear on its own line.
 ####warn
-If present, with some value provided, Ford will print warning messages for any 
-undocumented items which it encounters.
+If present 'true', Ford will print warning messages for any 
+undocumented items which it encounters and any time it can not find the source code for
+some item where it is requested as part of the documentation. (_default:_ false)
 ####docmark
 The symbol(s) following an exclaimation mark which
 designates that a comment contains documentation. For excample, if the docmark
-was `>`, comments would then be designated by `!>`. The docmark can be
-anything you like, as long as it does not contain something which (ordinarily)
-has special meaning for regular expressions. Thus, `*`, `+`, and `?`
-would not be valid and would yield incorrect results. (_default:_ `!`)
+was `!`, comments would then be designated by `!!`. It should not be
+the same as any other docmark. (_default:_ `!`)
 ####predocmark
 The symbol(s) following an exclaimation mark which
 designates that a comment contains documentation preceding the code which
 it is documenting. For excample, if the docmark
-was `>`, comments would then be designated by `!>`. The docmark can be
-anything you like, as long as it does not contain something which (ordinarily)
-has special meaning for regular expressions. Thus, `*`, `+`, and `?`
-would not be valid and would yield incorrect results. It should also not be
-the same as your regular docmark.
+was `>`, comments would then be designated by `!>`. It should not be
+the same as any other docmark. (_default:_ `>`)
 ####docmark_alt
 The symbol(s) following an exclaimation mark which
 designate that the following set of comments, until the end of the block, are all
 documentation. This mark needs only to be used at the beginning of the block,
 after which all regular comments will be treated as documentation. For excample,
-if the docmark was `>`, comments would then be designated by `!>`. An example of
+if the docmark was `*`, comments would then be designated by `!*`. An example of
 such a block of documentation is provided.
 ```fortran
 !# This is an example. 
@@ -101,20 +109,14 @@ subroutine blah()
 
 end subroutine blah
 ```
-The docmark_alt can be
-anything you like, as long as it does not contain something which (ordinarily)
-has special meaning for regular expressions. Thus, `*`, `+`, and `?`
-would not be valid and would yield incorrect results. It should not be the same symbol as any other docmarks.
+It should not be the same symbol as any other docmark. (_default:_ `*`)
 ####predocmark_alt
 The symbol(s) following an exclaimation mark which
 designate the start of a block of documentation preceding the code which
 it is documenting and that all further comments within this block will be
-treated as documentation. For excample, if the predocmark_alt
-was `>`, comments would then be designated by `!>`. The docmark can be
-anything you like, as long as it does not contain something which (ordinarily)
-has special meaning for regular expressions. Thus, `*`, `+`, and `?`
-would not be valid and would yield incorrect results. It should also not be
-the same as any other docmarks.
+treated as documentation. For example, if the predocmark_alt
+was `#`, comments would then be designated by `!#`. It should not be
+the same as any other docmark.  (_default:_ `#`)
 ####display
 How much documentation should be printed. Options are
 'public', 'private', 'protected', or any combination of those three. Each
@@ -181,4 +183,3 @@ The author's website.
 Project file options will be overriden by [[Command Line Options]].See
 [./example-project-file.md](https://github.com/cmacmackin/ford/blob/master/example-project-file.md)
 for a sample project file.
-
