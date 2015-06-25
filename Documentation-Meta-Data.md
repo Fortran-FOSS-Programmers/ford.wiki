@@ -44,7 +44,7 @@ is used when the documentation is being searched.
 A brief description of this part of the code. If not specified, then FORD will
 use the first paragraph of the body of your documentation.
 ####deprecated
-If this is present and not empty then a label saying "Deprecated" will be
+If this is present and set to 'true' then a label saying "Deprecated" will be
 placed in the documentation.
 ####display
 Overrides the global display settings specified in the [project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#display). It instructs FORD
