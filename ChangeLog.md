@@ -1,3 +1,17 @@
+##Version 3.0.0
+- Added option to exclude contents of [directories](https://github.com/cmacmackin/ford/wiki/Project-File-Options#exclude_dir)
+- Fixed a bug in creating output files in Windows
+- Now preprocesses code from files whose extensions indicate that this is necessary, prior
+  to extracting documentation. This can be
+  [deactivated](https://github.com/cmacmackin/ford/wiki/Project-File-Options#preprocess). The
+  user can also specify which 
+  [macros](https://github.com/cmacmackin/ford/wiki/Project-File-Options#macro)
+  should be provided to the preprocessor.
+- Change the meta-data settings "deprecated" and "warn" so that their value now needs to be "true"
+  in order to have any effect.
+- predocmark, docmark_alt, and predocmark_alt now have the default values of `>`, `*`, and `#`,
+  respectively.
+- Improved support for parsing type-bound procedures.
 ##Version 2.1.0
 - Added support for [linking](https://github.com/cmacmackin/ford/wiki/Writing-Documentation#links)
   to other parts of the documentation. 
