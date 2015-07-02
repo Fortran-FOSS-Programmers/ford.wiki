@@ -6,9 +6,6 @@ things which I'd like to do at some point include:
   Support for fixed-form code is less of a priority.
 - Add the ability to produce dependency diagrams and inheritance diagrams for
   modules and types, respectively.
-- Make more options configurable from the command-line.
-- Test on some more code, including that of other people, who may have different
-  coding styles.
 - Add the ability to identify function calls and use this to work out
   call-trees (subroutine calls are already captured, although not yet used
   in any of the output).
@@ -19,7 +16,7 @@ things which I'd like to do at some point include:
 - Add the ability to recognize the use of intrinsic modules
 - Add the ability to allow for ``only`` statements when loading modules and for
   renaming module procedures when loading them.
-- Add support for submodules, coarrays, and any other Fortran 2008 features
+- Add support for submodules, coarrays, and any other Fortran 2008 and 2015 features
   which require it.
 
 Things which ideally I would do, but are not currently on the radar include:
