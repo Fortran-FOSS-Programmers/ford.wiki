@@ -11,3 +11,11 @@ your home directory.
 
 If you prefer, you can install all of those [[dependencies|Dependencies]] manually and clone
 FORD from Github. Place FORD somewhere in your PYTHONPATH.
+
+Alternatively, on Mac OS X, FORD can be installed with the [Homebrew[(http://brew.sh) package manager. To install the latest release published via Homebrew, use the command:
+
+    brew install FORD
+
+If you prefer to install the current development `master` branch directly from github use:
+
+    brew install --HEAD FORD
