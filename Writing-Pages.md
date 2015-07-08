@@ -1,6 +1,6 @@
 If a `page_dir` is specified in the metadata of your project file, then FORD will produce a set of
 pages from the contents of this directory. These pages will not be associated with any source code.
-The "homepage" for this documentation well be a file by the name of `index.md` in `page_dir`.
+The "homepage" for this documentation will be a file by the name of `index.md` in `page_dir`.
 
 ##Writing Pages
 Pages are written in Markdown and their files must have the extension `.md` (otherwise they 
