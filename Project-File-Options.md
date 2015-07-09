@@ -50,9 +50,9 @@ within the documentation. See [[Writing Pages]] for details.
 ####css
 The path to a custom style-sheet which can be used to modify the
 appearance of the output.
-####md\_extension
+####md\_extensions
 The name of any Markdown extensions which you wish to be used
-when parsing your documentation. For example, 'markdown.etensions.toc'. Note
+when parsing your documentation. For example, 'markdown.extensions.toc'. Note
 that Markdown-Extra, CodeHilite, and Meta-Data are loaded by default.
 ####extensions
 File extensions which will be read by FORD for documentation. Each extension
