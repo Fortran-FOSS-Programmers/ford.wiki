@@ -1,3 +1,14 @@
+##Version 3.1.0
+Fixed bugs causing certain files (e.g. CSS and JavaScript) to appear to never be updated. This can be problematic with certain build systems. Also fixed an error which caused the pages feature to be unable to copy sub-directories.
+
+Added a `-q`/`--quiet` option to the CLI (as well as a `quiet` setting for project file metadata) which suppresses all output from FORD.
+
+##Version 3.0.2
+Fixed bug in link to a single source file in the main menu, if the file name contained an uppercase letter.
+
+##Version 3.0.1
+Fixed errors when documentation followed alternative documentation. Also added checks to ensure that none of the docmarks are the same. This was supposed to be in the previous release, but was overlooked.
+
 ##Version 3.0.0
 - Added option to exclude contents of [directories](https://github.com/cmacmackin/ford/wiki/Project-File-Options#exclude_dir)
 - Fixed a bug in creating output files in Windows
