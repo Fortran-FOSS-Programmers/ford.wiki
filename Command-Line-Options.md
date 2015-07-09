@@ -1,10 +1,10 @@
 The command-line interface is given below:
 
 ```
-usage: ford.py [-h] [-d PROJECT_DIR] [-p PAGE_DIR] [-o OUTPUT_DIR] [-s CSS]
-               [--exclude EXCLUDE] [--exclude_dir EXCLUDE_DIR] [-e EXTENSIONS]
-               [-m MACRO] [-w] [--no-warn] [-q] [-v] [-V]
-               project_file
+ford.py [-h] [-d PROJECT_DIR] [-p PAGE_DIR] [-o OUTPUT_DIR] [-s CSS]
+        [--exclude EXCLUDE] [--exclude_dir EXCLUDE_DIR] [-e EXTENSIONS]
+        [-m MACRO] [-w] [--no-warn] [-q] [-v] [-V]
+        project_file
 ```
 
 ####PROJECT\_DIR
