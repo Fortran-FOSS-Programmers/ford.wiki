@@ -76,9 +76,11 @@ system. (_default:_ true)
 Macros to be provided to the C preprocessor when applying it to source files. Can take the form
 `mac-name` or `mac-name=mac-value`. Each macro must appear on its own line.
 ####warn
-If present 'true', Ford will print warning messages for any 
+If 'true', FORD will print warning messages for any 
 undocumented items which it encounters and any time it can not find the source code for
 some item where it is requested as part of the documentation. (_default:_ false)
+####quiet
+If 'true', FORD will suppress all output documenting its progress. (_default:_ false)
 ####docmark
 The symbol(s) following an exclaimation mark which
 designates that a comment contains documentation. For excample, if the docmark
