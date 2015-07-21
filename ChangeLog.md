@@ -1,3 +1,32 @@
+##Version 4.0.0
+Non-backwards compatible changes:
+- Removed `-v`/`--verbose` and `--no-warn` from CLI, as they were unnecessary
+- Changed the default `predocmark_alt` from `#` to `|`
+- Meta-data no longer displayed in procedure, interface, and derived type summaries if those
+  entities have their own page
+
+New features:
+- Can now change [sort order](https://github.com/cmacmackin/ford/wiki/Project-File-Options#sort)
+- Option to force FORD to read all non-string and non-comment source code as [lower case]
+  (https://github.com/cmacmackin/ford/wiki/Project-File-Options#lower)
+- Support for coarrays
+- Option to turn off search feature, either in 
+  [project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#search) or at
+  [command line](https://github.com/cmacmackin/ford/wiki/Command-Line-Options#--no-search)
+  (useful for large projects, as generating the search database can take a long time)
+- Recognition of intrinsic and common third-party modules, with links to external documentation 
+  (`iso_fortran_env`, `iso_c_binding`, `ieee_arithmetic`, `ieee_exceptions`, `ieee_features`, `omp_lib`,
+  `mpi`, `mpi_f08`, `openacc`)
+- Ability to [add recognition](https://github.com/cmacmackin/ford/wiki/Project-File-Options#extra_mods)
+  of third-party modules and links to their documentation
+
+Bug fixes:
+- Fixed extraneous text resulting from using the `markdown.extras.abbrv` plugin with abbreviations in the
+  project summary ([Issue 61](https://github.com/cmacmackin/ford/issues/61))
+- Fixed links to functions in modules ([Issue 60](https://github.com/cmacmackin/ford/issues/60))
+- Fixed a warning which was sometimes raised by Beautiful Soup 
+  ([Issue 59](https://github.com/cmacmackin/ford/issues/59))
+
 ##Version 3.1.0
 Fixed bugs causing certain files (e.g. CSS and JavaScript) to appear to never be updated. This can be problematic with certain build systems. Also fixed an error which caused the pages feature to be unable to copy sub-directories. Finally, fixed an issue which could have potentially broken the command-line `-w`/`--warn` option.
 
