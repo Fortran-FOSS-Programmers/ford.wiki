@@ -1,10 +1,10 @@
 The command-line interface is given below:
 
 ```
-ford.py [-h] [-d PROJECT_DIR] [-p PAGE_DIR] [-o OUTPUT_DIR] [-s CSS]
-        [--exclude EXCLUDE] [--exclude_dir EXCLUDE_DIR] [-e EXTENSIONS]
-        [-m MACRO] [-w] [--no-warn] [-q] [-v] [-V]
-        project_file
+usage: ford.py [-h] [-d PROJECT_DIR] [-p PAGE_DIR] [-o OUTPUT_DIR] [-s CSS]
+               [--exclude EXCLUDE] [--exclude_dir EXCLUDE_DIR] [-e EXTENSIONS]
+               [-m MACRO] [-w] [--no-search] [-q] [-V]
+               project_file
 ```
 
 ####PROJECT\_DIR
@@ -39,12 +39,11 @@ Macros of the form `mac-name` or `mac-name=mac-value` to be used when
 files. This option may be repeated to specify multiple macros.
 ####`-w`/`--warn`
 Print warnings for every undocumented item encountered.
-####`--no-warn`
-Do not print warnings for every undocumented item encountered. This is the default behaviour. 
-###`-q`/`--quiet`
+####`-q`/`--quiet`
 Do not print any description of progress.
-###`-v`/`--verbose`
-Print description of progress (default).
+####`--no-search`
+Do not create the search feature in the documentation. As creating this is time-consuming,
+it may be useful to turn it off if your project is large.
 ####project\_file
 The file containing a description of your project and various settings
 for FORD.
