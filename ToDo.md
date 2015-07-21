@@ -11,12 +11,9 @@ things which I'd like to do at some point include:
   in any of the output).
 - Add the option for users to specify a Creative Commons license for their
   documentation, which will be inserted into the page footer.
-- Provide an option to force all (non-string) text which is captured to be
-  lower case.
-- Add the ability to recognize the use of intrinsic modules
 - Add the ability to allow for ``only`` statements when loading modules and for
   renaming module procedures when loading them.
-- Add support for submodules, coarrays, and any other Fortran 2008 and 2015 features
+- Add support for submodules and any other Fortran 2008 and 2015 features
   which require it.
 
 Things which ideally I would do, but are not currently on the radar include:
