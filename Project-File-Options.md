@@ -149,6 +149,7 @@ The order in which to display entities (variables, procedures, etc.) in the docu
   displayed in the same order as they occur in the source code/
 - `type-alpha`: Sort variables (and functions) by type. Within these categories,
   items are displayed in alphabetical order.
+
 ####extra_mods
 A list of modules (and their external documentation) which are not included in the project.
 An entry takes the form `module_name:url` where `module_name` is its name as
