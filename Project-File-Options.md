@@ -60,7 +60,7 @@ must be on its own line. (_default:_ f90, f95, f03, f08, F90, F95, F03, F08)
 ####exclude
 Source files which should not be included in documentation. Each excluded file
 must be on its own line. Provide only the file-name, not the full path.
-####exclude_dir
+####exclude\_dir
 Directories whose contents should not be included in documentation. Each excluded
 directory must be on its own line. Provide only the directory name.
 ####extra\_vartypes
@@ -118,7 +118,7 @@ designate the start of a block of documentation preceding the code which
 it is documenting and that all further comments within this block will be
 treated as documentation. For example, if the predocmark_alt
 was `#`, comments would then be designated by `!#`. It should not be
-the same as any other docmark.  (_default:_ `#`)
+the same as any other docmark.  (_default:_ `|`)
 ####display
 How much documentation should be printed. Options are
 'public', 'private', 'protected', or any combination of those three. Each
@@ -137,6 +137,30 @@ for a given item using the
 FORD may not be able to extract the source code in all cases; see
 [here](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#source)
 for details. (_default:_ 'true')
+####sort
+The order in which to display entities (variables, procedures, etc.) in the documentation. Options are (_default:_ `src`)
+- `src`: Order which they occur in source code
+- `alpha`: Alphabetical order.
+- `permission`: Display public first, then protected, then private. Within these categories, items are
+  displayed in the same order as they occur in the source code.
+- `permission-alpha`: Display public first, then protected, then private. Within these categories,
+  items are displayed in alphabetical order.
+- `type`: Sort variables (and functions) by type. For each time, items are
+  displayed in the same order as they occur in the source code/
+- `type-alpha`: Sort variables (and functions) by type. Within these categories,
+  items are displayed in alphabetical order.
+####extra_mods
+A list of modules (and their external documentation) which are not included in the project.
+An entry takes the form `module_name:url` where `module_name` is its name as
+it would appear in a `use` statement, and `url` is the location of its documentation. Any entity
+which uses this module will provide a link to the external documentation in the same way that
+it would provide a link to the documentation of a module in the project.
+####lower
+If `true` then convert all non-string and non-comment source code to lower case prior to
+analyzing. (_default_: `false`)
+####search
+If `true` then add a search feature to the documentation. This can be time-consuming, so you may
+want to turn it off for large projects. (_default_: `true`)
 ####version
 The version name/number of your project.
 ####year
