@@ -1,3 +1,5 @@
+##Version 4.0.1
+Fixed a bug which caused FORD to try to interpret the `class default` statement in a `select type` construct as a variable declaration.
 ##Version 4.0.0
 Non-backwards compatible changes:
 - Removed `-v`/`--verbose` and `--no-warn` from CLI, as they were unnecessary
