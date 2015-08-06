@@ -136,7 +136,7 @@ for a given item using the
 [documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#source).
 FORD may not be able to extract the source code in all cases; see
 [here](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#source)
-for details. (_default:_ 'true')
+for details. (_default:_ 'false')
 ####sort
 The order in which to display entities (variables, procedures, etc.) in the documentation. Options are (_default:_ `src`)
 - `src`: Order which they occur in source code
