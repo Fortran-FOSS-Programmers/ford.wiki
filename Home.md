@@ -8,6 +8,8 @@ also be true for earlier versions, but no guarantees are provided.
 
 ##Some Projects Using FORD
 
+- [JSON-Fortran](https://github.com/jacobwilliams/json-fortran)
+  ([Documentation](http://jacobwilliams.github.io/json-fortran))
 - [FLAP](https://github.com/szaghi/FLAP)
   ([Documentation](http://szaghi.github.io/FLAP/index.html))
 - [Lib\_VTK\_IO](https://github.com/szaghi/Lib_VTK_IO)
