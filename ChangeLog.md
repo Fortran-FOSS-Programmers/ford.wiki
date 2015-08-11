@@ -1,3 +1,15 @@
+##Version 4.1.0
+New features:
+- adds support for submodules (a Fortran 2008 feature)
+- improved display of abstract derived types (previously there was no indication that they were abstract) and their deferred type-bound procedures (will show the required interface, if one is specified) ([Issue 68](https://github.com/cmacmackin/ford/issues/68))
+- can now handle multiple entities of the same type with the same name
+- a `--debug` command-line flag which will cause FORD to produce a backtrace if it encounters an error when parsing a file.
+
+Bug fixes:
+- now recognizes module procedures inside generic interfaces even if the word "module" is not used ([Issue 69](https://github.com/cmacmackin/ford/issues/69))
+- fixed broken links to overloaded operators ([Issue 67](https://github.com/cmacmackin/ford/issues/67))
+- fixed a regression which caused procedure arguments to be listed in an order different from that found in the source code ([Issue 64](https://github.com/cmacmackin/ford/issues/67))
+
 ##Version 4.0.1
 Fixed a bug which caused FORD to try to interpret the `class default` statement in a `select type` construct as a variable declaration.
 ##Version 4.0.0
