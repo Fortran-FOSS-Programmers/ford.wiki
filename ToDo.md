@@ -1,4 +1,4 @@
-This software is still extremely young and much remains to be done. Various
+This software is still quite young and much remains to be done. Various
 things which I'd like to do at some point include:
 
 - Support some of the old Fortran 77 ways of doing things, as these are often
@@ -13,8 +13,6 @@ things which I'd like to do at some point include:
   documentation, which will be inserted into the page footer.
 - Add the ability to allow for ``only`` statements when loading modules and for
   renaming module procedures when loading them.
-- Add support for submodules and any other Fortran 2008 and 2015 features
-  which require it.
 
 Things which ideally I would do, but are not currently on the radar include:
 
