@@ -1,9 +1,10 @@
 The command-line interface is given below:
 
 ```
-usage: ford.py [-h] [-d PROJECT_DIR] [-p PAGE_DIR] [-o OUTPUT_DIR] [-s CSS]
-               [--exclude EXCLUDE] [--exclude_dir EXCLUDE_DIR] [-e EXTENSIONS]
-               [-m MACRO] [-w] [--no-search] [-q] [-V]
+usage: ford.py [-h] [-d PROJECT_DIR] [-p PAGE_DIR] [-o OUTPUT_DIR]
+               [-s CSS] [--exclude EXCLUDE] [--exclude_dir EXCLUDE_DIR]
+               [-e EXTENSIONS] [-m MACRO] [-w] [--no-search] [-q] [-V] 
+               [--debug]
                project_file
 ```
 
@@ -44,6 +45,8 @@ Do not print any description of progress.
 ####`--no-search`
 Do not create the search feature in the documentation. As creating this is time-consuming,
 it may be useful to turn it off if your project is large.
+####`--debug`
+Allows FORD to crash and display a Python backtrace if an error is encountered when parsing a file.
 ####project\_file
 The file containing a description of your project and various settings
 for FORD.
