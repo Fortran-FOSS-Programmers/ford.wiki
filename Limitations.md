@@ -9,9 +9,6 @@ FORD can not handle all conceivable Fortran codes as of yet. Limitations include
   preprocessor prior to extracting the documentation. While this means that the final API will be
   reflected in the documentation, it may be less useful for developers who might like to know what
   particular macros are for.
-- Multiple entities with same name. If you have more than one entity of the same type (e.g. variable,
-  procedure, module, etc.) within your project then their pages will be overwritten. For most projects 
-  this probably wouldn't be an issue, but for complex ones with different compile options it could be.
 - No concept of ``only`` when a module is ``use``d. This is only a problem when names are changed in this
   statement, as FORD will not be aware that this has happened. Otherwise, FORD has been written in such a
   way that no problems should occur.
