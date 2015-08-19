@@ -1,7 +1,7 @@
 You can specify various options and information for your project in the
 meta-data of your project file. Quoting from the
 [Markdown Meta-Data](https://pythonhosted.org/Markdown/extensions/meta_data.html)
-page:
+page (and not intending to give an example of the meta-data fields supported by FORD):
 
 > Meta-data consists of a series of keywords and values defined at the beginning of a markdown document like this:
 >
