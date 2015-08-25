@@ -161,7 +161,8 @@ Note that this can increase run-time substantially. The following graphs are pro
   types) on the type list page
 - A graph showing the call-tree for all programs and procedures on the procedure list page 
 
-(_default:_ `false`)
+Note that, at present, call-trees only work for procedural programming and will not identify any calls to type-bound procedures. (_default:_ `false`)
+
 ####sort
 The order in which to display entities (variables, procedures, etc.) in the documentation. Options are (_default:_ `src`)
 - `src`: Order which they occur in source code
