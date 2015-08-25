@@ -18,3 +18,8 @@ quickly design professional looking pages. An example of some output is shown
 here.
 
 ![Some example output.](output-example.png)
+
+If you have the [graph feature](https://github.com/cmacmackin/ford/wiki/Project-File-Options#graph)
+turned on, then you can expect FORD to produce call-graphs (among other types of graphs) like that
+shown below:
+![A sample call-graph](callgraph.svg)
