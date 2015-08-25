@@ -2,23 +2,15 @@ This software is still quite young and much remains to be done. Various
 things which I'd like to do at some point include:
 
 - Support some of the old Fortran 77 ways of doing things, as these are often
-  still used. This includes PARAMETER statements and EXTERNAL statements.
+  still used. This includes PARAMETER statements and DATA statements.
   Support for fixed-form code is less of a priority.
-- Add the ability to produce dependency diagrams and inheritance diagrams for
-  modules and types, respectively.
-- Add the ability to identify function calls and use this to work out
-  call-trees (subroutine calls are already captured, although not yet used
-  in any of the output).
+- Add the ability to identify type-bound procedure calls and use these to
+  construct call-trees.
 - Add the option for users to specify a Creative Commons license for their
   documentation, which will be inserted into the page footer.
-- Add the ability to allow for ``only`` statements when loading modules and for
-  renaming module procedures when loading them.
 
 Things which ideally I would do, but are not currently on the radar include:
 
 - Add the ability for people to customize appearance of the output more (this
   would require drastic changes to the template system).
 - Support fixed-form Fortran (doable, but low priority).
-- Add the ability to identify type-bound procedure calls and use these to
-  construct call-trees. This would be extremely difficult, as it would
-  require keeping track of names and types of variables throughout the code.
