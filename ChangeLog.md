@@ -3,7 +3,7 @@ New features:
 - Ability to produce [graphs](https://github.com/cmacmackin/ford/wiki/Project-File-Options#graph) describing:
   - module dependencies
   - derived type inheritance
-  - procedure call-trees
+  - procedure call-trees (except for type-bound procedures)
 - Support for `only` statement and rename-lists within `use` statement
 - Support for `volatile` and `asynchronous` statements
 - Support for non-ASCII characters in documentation ([Issue 73](https://github.com/cmacmackin/ford/issues/73)) 
