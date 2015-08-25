@@ -18,6 +18,7 @@ Code refactoring:
 - Output module rewritten to be object-oriented
 - Moved argument parsing and configuration processing to separate method from `main()`
 - Entry point is now `run()` which gets configurations and passes them to `main()`
+
 ##Version 4.1.0
 New features:
 - adds support for submodules (a Fortran 2008 feature)
