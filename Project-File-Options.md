@@ -136,7 +136,12 @@ for a given item using the
 [documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#source).
 FORD may not be able to extract the source code in all cases; see
 [here](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#source)
-for details. (_default:_ 'false')
+for details. Note that this substantially increase run-time. (_default:_ 'false')
+####graph
+If set to 'true' then call-trees, dependency diagrams, and inheritance diagrams will be produced for the project. These require [Graphviz](http://graphviz.org/) to be installed. This behaviour can be overridden
+for a given item in the code using the
+[documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#graph).
+Note that this can increase run-time substantially. (_default:_ 'false')
 ####sort
 The order in which to display entities (variables, procedures, etc.) in the documentation. Options are (_default:_ `src`)
 - `src`: Order which they occur in source code
