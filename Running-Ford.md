@@ -22,4 +22,4 @@ here.
 If you have the [graph feature](https://github.com/cmacmackin/ford/wiki/Project-File-Options#graph)
 turned on, then you can expect FORD to produce call-graphs (among other types of graphs) like that
 shown below:
-![A sample call-graph](https://github.com/cmacmackin/ford/wiki/callgraph.svg)
+![A sample call-graph](callgraph.png)
