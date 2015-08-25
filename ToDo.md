@@ -13,6 +13,7 @@ things which I'd like to do at some point include:
   explaining what the file is for (for example, providing a build-script or some
   C-bindings). See [Issue 52](https://github.com/cmacmackin/ford/issues/52) for
   more details.
+- Add support for the Fortran 2008 block-construct.
 
 Things which ideally I would do, but are not currently on the radar include:
 
