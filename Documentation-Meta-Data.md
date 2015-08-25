@@ -76,3 +76,9 @@ If warnings are turned on at the
 [command line](https://github.com/cmacmackin/ford/wiki/Command-Line-Options#-w--warn) or in the 
 [project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#warn), then a message
 will be produced if an item's source code is not successfully extracted.
+####graph
+Overrides the global graph settings specified in the
+[project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#graph) for
+this particular entity in the code. If set to 'false', it no graphs will be produced on
+its page of documentation and it will not be included in any of the project-wide graphs
+which are displayed on list pages.
