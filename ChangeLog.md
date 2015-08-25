@@ -1,3 +1,23 @@
+##Version 4.2.0
+New features:
+- Ability to produce [graphs](https://github.com/cmacmackin/ford/wiki/Project-File-Options#graph) describing:
+  - module dependencies
+  - derived type inheritance
+  - procedure call-trees
+- Support for `only` statement and rename-lists within `use` statement
+- Support for `volatile` and `asynchronous` statements
+- Support for non-ASCII characters in documentation ([Issue 73](https://github.com/cmacmackin/ford/issues/73)) 
+
+Bug Fixes:
+- Fixed errors which occurred when using Python 3 ([Issue 72](https://github.com/cmacmackin/ford/issues/72))
+- Fixed bug causing initial values in a character array to all be displayed as identical ([Issue 71](https://github.com/cmacmackin/ford/issues/71))
+- Fixed problems which arose with submodules
+- Fixed various regressions (e.g. [Issue 70](https://github.com/cmacmackin/ford/issues/70)) and areas in code which could potentially cause problems
+
+Code refactoring:
+- Output module rewritten to be object-oriented
+- Moved argument parsing and configuration processing to separate method from `main()`
+- Entry point is now `run()` which gets configurations and passes them to `main()`
 ##Version 4.1.0
 New features:
 - adds support for submodules (a Fortran 2008 feature)
