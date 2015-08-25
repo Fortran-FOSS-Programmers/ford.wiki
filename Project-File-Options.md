@@ -136,12 +136,32 @@ for a given item using the
 [documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#source).
 FORD may not be able to extract the source code in all cases; see
 [here](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#source)
-for details. Note that this substantially increase run-time. (_default:_ 'false')
+for details. Note that this substantially increase run-time. (_default:_ `false`)
 ####graph
 If set to 'true' then call-trees, dependency diagrams, and inheritance diagrams will be produced for the project. These require [Graphviz](http://graphviz.org/) to be installed. This behaviour can be overridden
 for a given item in the code using the
 [documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#graph).
-Note that this can increase run-time substantially. (_default:_ 'false')
+Note that this can increase run-time substantially. The following graphs are produced:
+- For each module:
+  - a graph showing the modules which it `use`s and, if a submodule, the (sub)modules it is
+    descended from
+  - a graph showing which modules `use` and which submodules descend from this one
+- For each type:
+  - a graph showing all type which it descends from or contains as a component
+  - a graph showing all types which descend from or contain as a component this type
+- For each procedure:
+  - a graph showing all procedures called by this procedure and (for interfaces) any procedures which
+    it provides an interface to
+  - a graph showing all procedures which call this one or provide and interface to it
+- For each program:
+  - a graph showing the modules which are `use`d by the program
+  - a graph showing the procedures called by the program
+- A graph showing all module `use` dependencies on the module list page
+- A graph showing the inheritance structure of all derived types (and their use as components of other
+  types) on the type list page
+- A graph showing the call-tree for all programs and procedures on the procedure list page 
+
+(_default:_ `false`)
 ####sort
 The order in which to display entities (variables, procedures, etc.) in the documentation. Options are (_default:_ `src`)
 - `src`: Order which they occur in source code
