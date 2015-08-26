@@ -1,3 +1,6 @@
+##Version 4.2.1
+Fixed bugs in graph-generating which occurred if call-graphs had circular dependencies. Also changed the program-flow slightly so as to run faster when graphs are not being generated. Finally, fixed a mistake which meant that backtraces would not be produced during generation of documentation, even if `--debug` was used.
+
 ##Version 4.2.0
 New features:
 - Ability to produce [graphs](https://github.com/cmacmackin/ford/wiki/Project-File-Options#graph) describing:
