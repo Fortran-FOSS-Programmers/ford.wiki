@@ -2,7 +2,7 @@
 ###Introduction
  - [[About]]
  - [[Capabilities]]
- - [[Disclaimer]]
+ - [[Bug Reporting]]
  - [[ChangeLog]]
  - [[ToDo]]
 
