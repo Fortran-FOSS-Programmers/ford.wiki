@@ -161,7 +161,7 @@ Note that this can increase run-time substantially. The following graphs are pro
   types) on the type list page
 - A graph showing the call-tree for all programs and procedures on the procedure list page 
 
-Note that, at present, call-trees only work for procedural programming and will not identify any calls to type-bound procedures. (_default:_ `false`)
+Note that, at present, call-trees only work for procedural programming and will not identify any calls to type-bound procedures. Call-trees are not supposed to show intrinsic procedures. However, intrinsic procedures and even keywords may appear in a grey node on the graph. This means that it this procedure was not known (or overlooked) by the developers. Please report this is a bug. (_default:_ `false`)
 
 ####sort
 The order in which to display entities (variables, procedures, etc.) in the documentation. Options are (_default:_ `src`)
