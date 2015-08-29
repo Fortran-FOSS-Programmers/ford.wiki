@@ -15,5 +15,7 @@ also be true for earlier versions, but no guarantees are provided.
 - [Lib\_VTK\_IO](https://github.com/szaghi/Lib_VTK_IO)
   ([Documentation](http://szaghi.github.io/Lib_VTK_IO/index.html))
 - [bspline-fortran](https://github.com/jacobwilliams/bspline-fortran) ([Documentation](http://jacobwilliams.github.io/bspline-fortran/))
+- [PlPlotLib](http://github.com/hornekyle/PlPlotLib)
+  ([Documentation](http://hornekyle.github.io/PlPlotLib))
 
 If you are using FORD in one of your projects, feel free to add it here.
