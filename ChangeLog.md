@@ -1,3 +1,13 @@
+##Version 4.2.2
+Various bugfixes:
+- Fixed attribute statements not being correctly parsed and could be misidentified as function calls ([Issue 76](https://github.com/cmacmackin/ford/issues/76))
+- Fixed functions not being recognized if `result()` was placed after `bind(c)` ([Issue 77](https://github.com/cmacmackin/ford/issues/77))
+- Fixed FORD crashing if a deferred type-bound procedure was added to a type-bound generic interface ([Issue 79](https://github.com/cmacmackin/ford/issues/79))
+- More Fortran intrinsic procedures and keywords are now recognized and ignored when searching for function calls ([Issue 78](https://github.com/cmacmackin/ford/issues/78), [Issue 82](https://github.com/cmacmackin/ford/issues/82), [Pull Request 80](https://github.com/cmacmackin/ford/pull/80))
+- Broken link to page-tree fixed ([Issue 81](https://github.com/cmacmackin/ford/issues/81))
+- Dummy arguments with no `intent` now allowed ([Pull Request 80](https://github.com/cmacmackin/ford/pull/80))
+- `name='...'` now being noted in `bind(c)`
+
 ##Version 4.2.1
 Fixed bugs in graph-generating which occurred if call-graphs had circular dependencies. Also changed the program-flow slightly so as to run faster when graphs are not being generated. Finally, fixed a mistake which meant that backtraces would not be produced during generation of documentation, even if `--debug` was used.
 
