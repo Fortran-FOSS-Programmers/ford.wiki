@@ -1,3 +1,6 @@
+##Version 4.2.3
+Added `graphviz` package as a dependency.
+
 ##Version 4.2.2
 Various bugfixes:
 - Fixed attribute statements not being correctly parsed and could be misidentified as function calls ([Issue 76](https://github.com/cmacmackin/ford/issues/76))
