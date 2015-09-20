@@ -1,3 +1,14 @@
+##Version 4.3.0
+Improvementss:
+- Added ability to pan and zoom on large graphs (Issue #87)
+- Added support for enumerators (Issue #88)
+- Added IEEE subroutines to the list of intrinsic procedures (Pull Request #80)
+
+Bug Fixes:
+- Ensured case-insensitivity of when identifying function calls (e.g. Issues #86)
+- No intent now recognized as different from `intent(inout)` (Pull Request #80)
+- Removed from spaces from recorded names of intrinsic procedures (70e3d1e5)
+
 ##Version 4.2.3
 Added `graphviz` package as a dependency.
 
