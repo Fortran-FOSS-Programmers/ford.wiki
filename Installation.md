@@ -9,6 +9,17 @@ documentation, you can install FORD and its dependencies in a
 [virtualenv](https://virtualenv.pypa.io/en/latest/) located somewhere in
 your home directory.
 
+If you wish to generate call-graphs, dependency graphs, and inheritance graphs then you will
+need to install the Graphviz binary. On Ubuntu and Debian based systems, this can be done
+with
+```bash
+sudo apt-get install graphviz
+```
+
+In order to provide faster generation of the search database, [LXML](http://lxml.de/) can be
+installed. This may be done via pip, but doing so may require the installation of a Python
+development package (`python-dev` on Ubuntu) through your Linux distribution's package manager.
+
 If you prefer, you can install all of those [[dependencies|Dependencies]] manually and clone
 FORD from Github. Place FORD somewhere in your PYTHONPATH.
 
