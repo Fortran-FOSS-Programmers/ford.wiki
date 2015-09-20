@@ -6,8 +6,8 @@ In addition to the standard Python libraries, the following modules are needed:
 - [Markdown](https://pythonhosted.org/Markdown/)
 - [Beautiful Soup](http://www.crummy.com/software/BeautifulSoup/bs4/doc/)
 - [Markdown-Include](https://pypi.python.org/pypi/markdown-include)
-- [graphviz](https://pypi.python.org/pypi/graphviz)
+- [graphviz](https://pypi.python.org/pypi/graphviz) (requires the [Graphviz](http://graphviz.org/) binary to be installed as well)
 
-All of these can be installed via pip. If
+All of these (except the Graphviz binary) can be installed via pip. If
 you [[install FORD|Installation]] itself via pip then the dependencies will be handled
 automatically.
