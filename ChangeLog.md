@@ -1,3 +1,15 @@
+##Version 4.4.0
+Improvements:
+- FORD can now handle custom include-paths for preprocessed files. These are specified in the project file
+using the [include](https://github.com/cmacmackin/ford/wiki/Project-File-Options#include) setting. (Issue #90)
+- Headings in the sidebar now start out collapsed. They can be uncollapsed by clicking on the title in the heading. This
+is to prevent the sidebar being longer than the actual documentation on the page. Thanks to Jérémie Burgalat for
+suggesting and doing the initial work on this.
+
+Bug fixes:
+- Fixed bug causing information about generic type-bound procedures to be left blank (Issue #92)
+- Long names will no longer overflow the sidebar, but will be truncated and given ellipsis dots
+
 ##Version 4.3.0
 Improvements:
 - Added ability to pan and zoom on large graphs (Issue #87)
