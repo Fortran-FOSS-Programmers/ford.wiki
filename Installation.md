@@ -23,7 +23,7 @@ development package (`python-dev` on Ubuntu) through your Linux distribution's p
 If you prefer, you can install all of those [[dependencies|Dependencies]] manually and clone
 FORD from Github. Place FORD somewhere in your PYTHONPATH.
 
-Alternatively, on Mac OS X, FORD can be installed with the [Homebrew[(http://brew.sh) package manager. To install the latest release published via Homebrew, use the command:
+Alternatively, on Mac OS X, FORD can be installed with the [Homebrew](http://brew.sh) package manager. To install the latest release published via Homebrew, use the command:
 
     brew install FORD
 
