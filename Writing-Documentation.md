@@ -86,8 +86,8 @@ abomination which should be wiped from the face of this Earth).
 By default, FORD will preprocess any files in which all letters in the extension
 are capitalized, prior to parsing them for documentation. This behaviour can
 [be disabled](https://github.com/cmacmackin/ford/wiki/Project-File-Options#preprocess)
-if desired. Note that any syntax-highlighted source code which is included in the
-documentation will be displayed in its non-preprocessed form.
+if desired. Note that any syntax-highlighted source code which is provided (e.g. as an example)
+in the documentation comments will be displayed in its non-preprocessed form.
 
 ## Markdown
 All documentation, both that provided within the source files and that given
