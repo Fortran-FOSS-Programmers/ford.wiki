@@ -17,5 +17,7 @@ also be true for earlier versions, but no guarantees are provided.
 - [bspline-fortran](https://github.com/jacobwilliams/bspline-fortran) ([Documentation](http://jacobwilliams.github.io/bspline-fortran/))
 - [PlPlotLib](http://github.com/hornekyle/PlPlotLib)
   ([Documentation](http://hornekyle.github.io/PlPlotLib))
+- [Aotus](https://bitbucket.org/apesteam/aotus)
+  ([Documentation](https://geb.sts.nt.uni-siegen.de/doxy/aotus/)
 
 If you are using FORD in one of your projects, feel free to add it here.
