@@ -1,3 +1,15 @@
+##Version 4.5.0
+New features:
+- support for Fortran's `include` statements, which search in the directory containing the file and in the include-directories (Issue #94)
+- limited support for the 2008 standard's `block` constructs, with variables declared within a block not listed (Issue #96)
+- limited support for non-Fortran source files, as described in the [wiki](https://github.com/cmacmackin/ford/wiki/Writing-Documentation#non-fortran-source-files) (Issue #52 )
+- displays line numbers next to the source listings on a source-file's page
+- can now specify a license for your documentation, which will be displayed in the page footer (see [wiki](https://github.com/cmacmackin/ford/wiki/Project-File-Options#license))
+
+Bug fixes:
+- improved handling of `exclude_dir`, so that it won't fail for certain cases (Issue #95) and so that it will now also ignore subdirectories
+- can now catch `use` statements within procedures nested arbitrarily deep within other procedures, programs, and modules
+
 ##Version 4.4.0
 Improvements:
 - FORD can now handle custom include-paths for preprocessed files. These are specified in the project file
