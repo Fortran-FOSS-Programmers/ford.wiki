@@ -66,6 +66,12 @@ directory must be on its own line. Provide only the directory name.
 ####extra\_vartypes
 Any extra types of variables which FORD should look for. This can be useful when 
 using, for example, the PETSc library. Each variable type must be on its own line.
+####extra\_filetypes
+Non-Fortran source files from which documentation should be extracted (see 
+[here](https://github.com/cmacmackin/ford/wiki/Writing-Documentation#non-fortran-source-files)).
+Multiple values may be provided, each on its own line. Each entry should consist of the
+extension of the file-type to be documented, a space, and then the character(s) designating
+a comment within such a file. Only single-line comments are supported.
 ####preprocess
 If set to 'true', then any files with extensions in which all letters are upper case
 will be passed through the standard C preprocessor used by gfortran/gcc before being parsed
@@ -209,6 +215,19 @@ A URL from which to download the source or
 binaries for this project.
 ####project\_website
 The homepage for this project.
+####license
+The licenses under which the documentation is released. Options are:
+- __by__: [Creative Commons attribution](http://creativecommons.org/licenses/by/4.0/) 
+- __by-nd__: [Creative Commons attribution, no derivatives](http://creativecommons.org/licenses/by-nd/4.0/)
+- __by-sa__: [Creative Commons attribution, share-alike](http://creativecommons.org/licenses/by-sa/4.0/)
+- __by-nc__: [Creative Commons attribution, non-commercial](http://creativecommons.org/licenses/by-nc/4.0/)
+- __by-nc-nd__: [Creative Commons attribution, non-commercial, non derivatives](http://creativecommons.org/licenses/by-nc-nd/4.0/)
+- __by-nc-sa__: [Creative Commons attribution, non-commercial, share-alike](http://creativecommons.org/licenses/by-nc-sa/4.0/)
+- __gfdl__: [GNU Free Documentation License](http://www.gnu.org/licenses/old-licenses/fdl-1.2.en.html)
+- __opl__: <a rel="license" href="http://opencontent.org/openpub/">Open Publication License</a>
+- __pdl__: <a rel="license" href="http://www.openoffice.org/licenses/PDL.html">Public Documentation License</a>
+- __bsd__: <a rel="license" href="http://www.freebsd.org/copyright/freebsd-doc-license.html">FreeBSD Documentation License</a>
+
 ####author
 The name of the person(s) or organization who wrote this project.
 ####author\_description
