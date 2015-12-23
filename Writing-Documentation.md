@@ -160,7 +160,9 @@ contents of the file (although this may fail if non-standard file extensions are
 for documenting build scripts or C wrappers. 
 
 To use this feature,
-the option `extra_filetypes` should be specified in the project file. It can hold multiple values, each of which
+the option `extra_filetypes` should be specified in the 
+[project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#extra_filetypes). 
+It can hold multiple values, each of which
 should be on its own line. Entries consist of the extension for the file-type which FORD is to analyze and the
 comment character(s), separated by a space. FORD only supports single-line comments. An example entry of this
 sort is
