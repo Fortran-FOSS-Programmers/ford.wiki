@@ -5,6 +5,7 @@ New features:
 - limited support for non-Fortran source files, as described in the [wiki](https://github.com/cmacmackin/ford/wiki/Writing-Documentation#non-fortran-source-files) (Issue #52 )
 - displays line numbers next to the source listings on a source-file's page
 - can now specify a license for your documentation, which will be displayed in the page footer (see [wiki](https://github.com/cmacmackin/ford/wiki/Project-File-Options#license))
+- support for FORTRAN77-style `parameter` statements
 
 Bug fixes:
 - improved handling of `exclude_dir`, so that it won't fail for certain cases (Issue #95) and so that it will now also ignore subdirectories
