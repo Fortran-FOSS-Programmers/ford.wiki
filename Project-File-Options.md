@@ -14,6 +14,10 @@ page (and not intending to give an example of the meta-data fields supported by 
 >
 >The first blank line ends all meta-data for the document. Therefore, the first line of a document must not be blank. All meta-data is stripped from the document prior to any further processing by Markdown.
 
+Project file options will be overriden by [[Command Line Options]].See
+[./example-project-file.md](https://github.com/cmacmackin/ford/blob/master/example-project-file.md)
+for a sample project file.
+
 The options which can be specified in the meta-data are listed below. Defaults
 are included in the description, if they exist.
 
@@ -82,7 +86,8 @@ system. (_default:_ true)
 Macros to be provided to the C preprocessor when applying it to source files. Can take the form
 `mac-name` or `mac-name=mac-value`. Each macro must appear on its own line.
 ####include
-Directories in which the C preprocessor searches for any `#include`ed files, such as headers. Each
+Directories in which the C preprocessor searches for any `#include`ed files, such as headers. These
+directories will also be searched for files loaded using Fortran's intrinsic `include` statement. Each
 directory must appear on its own line. 
 ####warn
 If 'true', FORD will print warning messages for any 
@@ -252,9 +257,3 @@ The author's LinkedIn profile.
 The author's email address.
 ####website
 The author's website.
-
----------------------------------------------------------------------------
-
-Project file options will be overriden by [[Command Line Options]].See
-[./example-project-file.md](https://github.com/cmacmackin/ford/blob/master/example-project-file.md)
-for a sample project file.
