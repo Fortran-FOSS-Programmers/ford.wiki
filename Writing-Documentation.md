@@ -151,3 +151,26 @@ parts of the documentation. The general syntax for this is `[[a(b):c(d)]]` where
 - `b` (optional) is `a`'s type of Fortran construct. This is necessary if you have multiple items with the same name (such as a type and its public constructor). If multiple items with the same name exist and `b` is not specified then FORD's behaviour is undefined; it will link to the first of those items which it finds. The available options are "procedure", "subroutine", "function", "proc" (all of which are interchangeable and specify a procedure), "interface", "absinterface" (both of which are for abstract interfaces), and "type", "file", "module", and "program" (which are self-explanatory).
 - `c` (optional) specifies an item within `a` which is to be linked to. The link's target will be `c`'s location on `a`'s page. If `c` is not present then the colon in the link must be omitted.
 - `d` (optional, `c` must also be present) is `c`'s type of Fortran construct. It can be used in the same manner as `b`, but has different options. These are "variable", "type", "constructor", "interface", "absinterface" (abstract interface), "subroutine", "function", "final" (finalization procedure), "bound" (type-bound procedure), "modproc" (module procedure in a generic interface block). None of these options are interchangeable. If no description is given then its meaning should be self-explanatory. If you specify an option that can not exist within `a` (for example, if `a` is a module and `c` is "bound") then a warning message is issued and the link is not generated.
+
+##Non-Fortran Source Files
+As of version 4.5.0, FORD now offers limited support for non-Fortran source files. While it will not analyze
+the code within such files, it can extract documentation for the file as a whole and display it on its own
+page, as done for Fortran source files. An attempt will also be made to apply syntax highlighting to the
+contents of the file (although this may fail if non-standard file extensions are used). This may be useful
+for documenting build scripts or C wrappers. 
+
+To use this feature,
+the option `extra_filetypes` should be specified in the project file. It can hold multiple values, each of which
+should be on its own line. Entries consist of the extension for the file-type which FORD is to analyze and the
+comment character(s), separated by a space. FORD only supports single-line comments. An example entry of this
+sort is
+```
+extra_filetypes: c   //
+                 sh  #
+                 py  #
+                 tex %
+```
+
+To write documentation in these files, simply place one of the usual documentation characters after the 
+specified comment characters. Note that the default documentation marker could cause problems in source files
+using a "shebang" at the start.
