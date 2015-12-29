@@ -114,7 +114,7 @@ after which all regular comments will be treated as documentation. For excample,
 if the docmark was `*`, comments would then be designated by `!*`. An example of
 such a block of documentation is provided.
 ```fortran
-!# This is an example. 
+!* This is an example. 
 !  Here is another line of comments.
 !  
 !  History
