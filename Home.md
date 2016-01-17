@@ -19,5 +19,6 @@ also be true for earlier versions, but no guarantees are provided.
   ([Documentation](http://hornekyle.github.io/PlPlotLib))
 - [Aotus](https://bitbucket.org/apesteam/aotus)
   ([Documentation](https://geb.sts.nt.uni-siegen.de/doxy/aotus/))
+- [fBlog](http://sourceforge.net/projects/fortranblog/) ([Documentation](http://oceamer.com/~denis/))
 
 If you are using FORD in one of your projects, feel free to add it here.
