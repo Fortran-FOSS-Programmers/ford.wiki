@@ -1,3 +1,6 @@
+##Version 4.5.1
+Bugfix: Typo corrected which was causing FORD to crash when analyzing interfaces located within programs. See Issue #101.
+
 ##Version 4.5.0
 New features:
 - support for Fortran's `include` statements, which search in the directory containing the file and in the include-directories (Issue #94)
