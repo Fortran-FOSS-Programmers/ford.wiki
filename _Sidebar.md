@@ -4,6 +4,7 @@
  - [[Capabilities]]
  - [[Bug Reporting]]
  - [[ChangeLog]]
+ - [[License]]
  - [[ToDo]]
 
 ###Installation
