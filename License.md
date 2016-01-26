@@ -14,7 +14,9 @@ A copy of the license is also provided below.
 
 Documents produced by FORD are derivative works derived from the input used in their production;
 they are not affected by this license.
+
 ----------------------------------------------------------------------------
+
 GNU GENERAL PUBLIC LICENSE
 ==========================
 
