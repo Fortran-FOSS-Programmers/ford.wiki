@@ -1,6 +1,6 @@
 ##Version 4.5.2
 Various bugfixes:
- - Documentation next to the `final` statement in a type definition now included with the information on the destructor (Issue #109)
+- Documentation next to the `final` statement in a type definition now included with the information on the destructor (Issue #109)
 - Fixed bug causing all spaces to be removed from the end of a line if that line is continued. This meant that the last token on one line and the first on the next would be combined, causing errors (part of Issue #107). 
 - Bullet points no longer show up next to check boxes in checklists, if the [markdown-checklist](https://github.com/FND/markdown-checklist) extension is used.
 - Fixed crash when procedure has empty argument list with whitespace (Issue #106)
