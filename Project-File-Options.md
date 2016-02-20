@@ -201,7 +201,8 @@ If `true` then convert all non-string and non-comment source code to lower case 
 analyzing. (_default_: `false`)
 ####search
 If `true` then add a search feature to the documentation. This can be time-consuming, so you may
-want to turn it off for large projects. (_default_: `true`)
+want to turn it off for large projects. Note that this process can be sped up if the 
+[lxml](http://lxml.de/) library is installed. (_default_: `true`)
 ####version
 The version name/number of your project.
 ####year
