@@ -1,3 +1,13 @@
+##Version 4.5.2
+Various bugfixes:
+ - Documentation next to the `final` statement in a type definition now included with the information on the destructor (Issue #109)
+- Fixed bug causing all spaces to be removed from the end of a line if that line is continued. This meant that the last token on one line and the first on the next would be combined, causing errors (part of Issue #107). 
+- Bullet points no longer show up next to check boxes in checklists, if the [markdown-checklist](https://github.com/FND/markdown-checklist) extension is used.
+- Fixed crash when procedure has empty argument list with whitespace (Issue #106)
+- Fixed regression where FORD no longer matches procedure arguments with interfaces (Issue #110)
+- Fixed potential problem that a constructor could be considered `private` by FORD when the corresponding derived type is `public`
+- Fixed regression causing ancestor types not to be properly recognized and linked to if they are in a different module.
+
 ##Version 4.5.1
 Bugfix: Typo corrected which was causing FORD to crash when analyzing interfaces located within programs. See Issue #101.
 
