@@ -1,3 +1,7 @@
+##Version 4.5.4
+Bug fix:
+- FORD no longer raises an error if it encounters an empty generic interface
+
 ##Version 4.5.3
 Bug fixes:
 - Fixed bug where FORD would not recognise procedure attributes when uppercase (Issue #107)
