@@ -1,3 +1,28 @@
+##Version 4.6.0
+New features:
+- Arbitrary [preprocessor](https://github.com/cmacmackin/ford/wiki/Project-File-Options#preprocessor) can now be specified (Issue #117, PR #129)
+- CPP now used as default preprocessor instead of gfortran, as former is more widespread (note that this should not 
+  change results of preprocessing)
+- Pages now ordered according to file-name (Issue #121, PR #122)
+- Integration of Gitter [sidecar](https://sidecar.gitter.im/)
+- Optionally [print date](https://github.com/cmacmackin/ford/wiki/Project-File-Options#print_creation_date) documentation created in the page footer (PR #115)
+- Can [export graphs](https://github.com/cmacmackin/ford/wiki/Project-File-Options#graph_dir) as SVG images and [graphviz](http://www.graphviz.org/) source (Issue #97)
+- Single [global switch](https://github.com/cmacmackin/ford/wiki/Project-File-Options#proc_internals) now available to hide local variables, derived types, etc. within procedures (Issue #100)
+- Support for [coloured edges](https://github.com/cmacmackin/ford/wiki/Project-File-Options#coloured_edges) in graphs, which can make it easier to read large graphs (Issue #113)
+
+Bug fixes:
+- `\g` in character literal no longer causes crash (Issue #136)
+- No longer interprets `concurrent` in `do concurrent` as function call (Issue #131)
+- Header doesn't cover links to particular lines of source code in source file pages (Issue #132)
+- Copying file trees now works on network file systems (Issue #128)
+- `::` now accepted in all `use` statements (Issue #120, PR #123)
+- `deferred` now included in lists of type-bound procedure attributes
+- Correct handling of include paths with user's home directory specified by `~` (Part of issue #134)
+- Correctly interprets output from preprocessors when running with Python 3 (PR #129)
+- Can now copy file hierarchies deeper than 10 directories (PR #127)
+- MathJax now works for both HTTP and HTTPS (PR #126)
+
+
 ##Version 4.5.4
 Bug fix:
 - FORD no longer raises an error if it encounters an empty generic interface
