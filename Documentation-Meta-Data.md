@@ -53,6 +53,9 @@ what items to display documentation for. Options are 'public', 'private', 'prote
 within this item should have its documentation displayed (although the item's own documentation
 will still be displayed). The option 'none' is ignored in  source files. Options will
 be inherited by any contents of this item.
+####proc_internals
+Overrides the global setting specified in the [project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#proc_internals) indicating whether to display the local variables, derived types, etc. within
+this procedure. May be `true` or `false`. `false` is equivalent to settign `display: none`.
 ####source
 Overrides the global source settings specified in the [project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#source). If 'true',
 then the syntax-highlighted source code for this item will be displayed at the bottom of its page of
