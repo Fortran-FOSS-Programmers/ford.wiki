@@ -87,7 +87,8 @@ By default, FORD will preprocess any files in which all letters in the extension
 are capitalized, prior to parsing them for documentation. This behaviour can
 [be disabled](https://github.com/cmacmackin/ford/wiki/Project-File-Options#preprocess)
 if desired. Note that any syntax-highlighted source code which is displayed in
-the output will be shown in its non-preprocessed form.
+the output will be shown in its non-preprocessed form. The default preprocessor is CPP
+in legacy mode (the same as used by gfortran), but arbitrary preprocessors may be specified.
 
 ## Markdown
 All documentation, both that provided within the source files and that given
