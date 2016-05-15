@@ -51,6 +51,9 @@ file.)
 ####page_dir
 A directory containing markdown files to be processed into individuals pages
 within the documentation. See [[Writing Pages]] for details.
+####graph_dir
+A directory where, if it is specified and `graphs` is set to `true`, SVG and graphviz copies
+of all graphs for your project will be placed. Note that name mangling is applied to the filenames.
 ####css
 The path to a custom style-sheet which can be used to modify the
 appearance of the output.
@@ -78,10 +81,9 @@ extension of the file-type to be documented, a space, and then the character(s) 
 a comment within such a file. Only single-line comments are supported.
 ####preprocess
 If set to 'true', then any files with extensions in which all letters are upper case
-will be passed through the standard C preprocessor used by gfortran/gcc before being parsed
-for documentation. However, any source code displayed in the documentation will be taken
-from the unprocessed file. This feature requires gfortran to be installed on the
-system. (_default:_ true)
+will be passed through the specified preprocessor, CPP by default. (_default:_ true)
+####preprocessor
+The preproccessor command to use on files with capitalized suffixes. Can include flags as needed. Macros and include paths specified in the project file will automatically be appended using the CPP interface, which is fairly standard. (_default_: cpp -traditional-cpp -E)
 ####macro
 Macros to be provided to the C preprocessor when applying it to source files. Can take the form
 `mac-name` or `mac-name=mac-value`. Each macro must appear on its own line.
@@ -143,6 +145,11 @@ choice can be overridden for a specific item using the
 [documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#display),
 and those settings will be inherited by any items they contain.
 (_default:_ 'public' and 'protected')
+####proc_internals
+If `false` then the local variables, derived types, etc. within public procedures will not be included in documentation. This is equivalent to setting `display: none` in the documentation meta data of each procedure.
+It can be overriden locally in the 
+[documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#proc_internals).
+(_default_: `true`)
 ####source
 If set to 'true', then the syntax-highlighted source code will be displayed at the bottom of the
 documentation page for each procedure, program, and derived type. This behaviour can be overridden
@@ -177,6 +184,10 @@ Note that this can increase run-time substantially. The following graphs are pro
 
 Note that, at present, call-trees only work for procedural programming and will not identify any calls to type-bound procedures. Call-trees are not supposed to show intrinsic procedures. However, intrinsic procedures and even keywords may appear in a grey node on the graph. This means that it this procedure was not known (or overlooked) by the developers. Please report this is a bug. (_default:_ `false`)
 
+####coloured_edges
+If `true` then edges connecting nodes in the graphs will be assigned various colours. This can make large graphs
+easier to read. Americans, please note that the proper spelling has been used here. (_default_: `false`)
+
 ####sort
 The order in which to display entities (variables, procedures, etc.) in the documentation. Options are (_default:_ `src`)
 - `src`: Order which they occur in source code
@@ -207,8 +218,15 @@ want to turn it off for large projects. Note that this process can be sped up if
 The version name/number of your project.
 ####year
 The year to display in the copyright notice. (_default:_ the current year)
+####print_creation_date
+If `true` then will print the date and time of creation, using the specified date format, in the footer of
+each page of documentation. (_default_: `false`)
+####creation_date
+A Python [datetime format](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior) to be 
+used if the date and time at which the documentation was generated is printed in the documentation footer.
+(_default_: `%Y-%m-%dT%H:%M:%S.%f%z`)
 ####project\_github
-The URL of the Github repository for this project.  
+The URL of the Github repository for this project.
 ####project\_bitbucket
 The URL of the BitBucket repository for this project.
 ####favicon
@@ -221,6 +239,9 @@ A URL from which to download the source or
 binaries for this project.
 ####project\_website
 The homepage for this project.
+####gitter\_sidecar
+The name of the project's chatroom on [Gitter](https://gitter.im), which can then be displayed using the
+Gitter [sidecar](https://sidecar.gitter.im/). 
 ####license
 The licenses under which the documentation is released. Options are:
 - __by__: [Creative Commons attribution](http://creativecommons.org/licenses/by/4.0/) 
