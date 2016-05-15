@@ -219,7 +219,7 @@ The version name/number of your project.
 ####year
 The year to display in the copyright notice. (_default:_ the current year)
 ####print_creation_date
-If `true` then will print the date and time of creation, using the specified date format, in the footer of
+If `true` then will print the date and time of creation, using the specified [date format](https://github.com/cmacmackin/ford/wiki/Project-File-Options#creation_date), in the footer of
 each page of documentation. (_default_: `false`)
 ####creation_date
 A Python [datetime format](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior) to be 
