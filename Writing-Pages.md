@@ -41,8 +41,8 @@ README
 ├── ChangeLog
 ├── Fluid Equations
 ├── Example Simulations
-|   ├── 1D shock tube
-|   └── Collapsing gas cloud
+|   ├── Collapsing gas cloud
+|   └── 1D shock tube
 └── ToDo
 ```
 The directory structure will be reproduced within the output documentation. The HTML files
@@ -51,7 +51,8 @@ will have the same names as the original Markdown files, except that the extensi
 pages then relative links can be used as though the links were being made between
 the Markdown files (remembering to make the extension `html` rather than `md`). Note that
 all non-Markdown files will be copied into the output directory hierarchy, so relative links
-to them (e.g. links to images) can also be relative.
+to them (e.g. links to images) can also be relative. Within the documentation, pages will be listed
+in the order of their file names sorted alphabetically.
 
 ## Example
 An example of how pages are displayed within the documentation FORD produces is given below.
