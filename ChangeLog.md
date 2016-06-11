@@ -1,3 +1,15 @@
+##Version 4.6.2
+Bug fixes:
+- Will no longer crash on FORTRAN77 `block data` construct, although these will not be documented yet, either (Issue #147)
+- Links to source files will now work (Issues #124, #145)
+- Derived types whose names start with `is` will no longer cause FORD to crash (Issue #148)
+- Preprocessor (`cpp`) now sees the `__GFORTRAN__` macro as being defined, consistent with its behaviour using traditional mode (Issue #139)
+
+##Version 4.6.1
+Bug fixes:
+- Regression causing MathJax not to work when viewing files locally now fixed (Issue #141)
+- Modules now analyzed in proper order even when containing procedures using other modules (Issue #138)
+
 ##Version 4.6.0
 New features:
 - Arbitrary [preprocessor](https://github.com/cmacmackin/ford/wiki/Project-File-Options#preprocessor) can now be specified (Issue #117, PR #129)
