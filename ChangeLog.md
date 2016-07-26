@@ -1,3 +1,8 @@
+##Version 5.0.2
+Bug fixes:
+- Fixed issue where all of the `@note`, `@todo`, `@warning`, and `@bug` environments were labelled as "Note" (Issue #152)
+- Fixed incompatibilities with Python 3 introduced in [Version 5.0.0](version-500) (Issue #153) 
+
 ##Version 5.0.1
 Bug fixes:
 - Extensions `.F` and `.FOR` now indicate preprocessed _fixed-form_ files, as intended
@@ -14,7 +19,7 @@ This is a major release and thus has some non-backwards compatible changes, alth
 
 New Features:
 - File dependency graphs are now produced, indicating the order in which files must be compiled (Issue #99)
-- Fixed-form code, in files with an extension in `fixed_extensions` can now be processed (using the [fixed2free](https://github.com/ylikx/fortran-legacy-tools/tree/master/fixed2free) tool by @ylikx)
+- Fixed-form code, in files with an extension in `fixed_extensions` can now be processed (using the [fixed2free](https://github.com/ylikx/fortran-legacy-tools/tree/master/fixed2free) tool by [ylikx](https://github.com/ylikx))
 - The legacy `block data` (Issue #147) and `common` features are now supported
 - Information is now provided on the number of source lines of code (Issue #98)
 - Output now has better support for smaller windows and screens (Issue #103)
