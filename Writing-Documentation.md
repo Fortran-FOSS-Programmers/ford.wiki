@@ -83,18 +83,18 @@ without needing the "docmark". The same effect can be achieved for preceding
 documentation by using the `predocmark_alt`, set to `|` by default. Both of these
 may be changed in the project file meta-data. 
 
-Please note that legacy Fortran (fixed-form code) is not supported at this
-time. If anyone would like to contribute the necessary modifications to
-./ford/reader.py to convert fixed-form syntax into free-form, it should not be
-difficult (see the approach taken by
-[f90doc](http://erikdemaine.org/software/f90doc/)). However, it is not a
-priority for me right now (since I regard fixed-form Fortran as an
-abomination which should be wiped from the face of this Earth).
+Legacy fixed-form FORTRAN code is now supported, using the 
+[fixed2free](https://github.com/ylikx/fortran-legacy-tools/tree/master/fixed2free) utility. 
+Files with extensions `.f`, `.for`, `.F`, or `.FOR` are interpreted as fixed-form, but these
+settings can be changed in the [project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#fixed_extensions). However, from a stylistic point of view, it is strongly recommended that
+free-form Fortran is used for all new code; this feature has only been added to support legacy
+code.
 
-By default, FORD will preprocess any files in which all letters in the extension
-are capitalized, prior to parsing them for documentation. This behaviour can
-[be disabled](https://github.com/cmacmackin/ford/wiki/Project-File-Options#preprocess)
-if desired. Note that any syntax-highlighted source code which is displayed in
+By default, FORD will preprocess any files with extensions `.F90`, `.F95`, `.F03`, `.F08`, `.F15`,
+`.F`, or `.FOR` prior to parsing them for documentation. This behaviour can
+[be disabled](https://github.com/cmacmackin/ford/wiki/Project-File-Options#preprocess) or 
+[different extensions](https://github.com/cmacmackin/ford/wiki/Project-File-Options#fpp_extensions)
+can be specified, if desired. Note that any syntax-highlighted source code which is displayed in
 the output will be shown in its non-preprocessed form. The default preprocessor is CPP
 in legacy mode (the same as used by gfortran), but arbitrary preprocessors may be specified.
 
@@ -130,8 +130,14 @@ document. For more details on that feature, see the
 Much like in Doxygen, you can use a ``@note`` environment to place the succeeding
 documentation into a special boxed paragraph. This syntax may be used at any location
 in the documentation comment and it will include as the note's contents anything until
-the end of the paragraph. Other environments which behave the same way are ``@warning``,
-``@todo``, and ``@bug``. Note that these designations are case-insensitive (which, as
+the first use of `@endnote` (provided there are no new `@note` or
+other environments, described below, started before then). If no such `@endnote` tag can 
+be found then the note's 
+contents will include until the end of the paragraph where the environment was activated.
+Other environments which behave the same way are ``@warning``,
+``@todo``, and ``@bug``.
+
+Note that these designations are case-insensitive (which, as
 Fortran programmers, we're all used to). If these environments are used within
 the first paragraph of something's documentation and you do not manually specify
 a summary, then the environment will be included in the summary of your
@@ -147,6 +153,11 @@ You can nest these include statments as many times as you like. All file paths a
 evaluated relative to the directory containing the project file, unless set to do
 otherwise.
 
+## Environment Variables
+FORD uses my [MD-Environ](https://github.com/cmacmackin/md-environ) extension. The syntax
+`${ENVIRONMENT_VAR}` will be replaced by the contents of environment variable `ENVIRONMENT_VAR`
+if it is defined, or an empty string otherwise.
+
 ## Macros
 FORD features two macros to make it easier to provide intradocumentation links. These are `|url|` which gets replaced by the [project URL](https://github.com/cmacmackin/ford/wiki/Project-File-Options#project_url), and `|media|`, which gets replaced by the (absolute) path to the 
 [media directory](https://github.com/cmacmackin/ford/wiki/Project-File-Options#media_dir)
@@ -157,9 +168,10 @@ In addition to conventional Markdown links, FORD provides its own syntax for lin
 parts of the documentation. The general syntax for this is `[[a(b):c(d)]]` where the different letters represent:
 
 - `a` is the name of the component of your project's code whose documentation is to be linked to. It could be a procedure, module, or anything else with its own page of documentation. This is the only item which is mandatory.
-- `b` (optional) is `a`'s type of Fortran construct. This is necessary if you have multiple items with the same name (such as a type and its public constructor). If multiple items with the same name exist and `b` is not specified then FORD's behaviour is undefined; it will link to the first of those items which it finds. The available options are "procedure", "subroutine", "function", "proc" (all of which are interchangeable and specify a procedure), "interface", "absinterface" (both of which are for abstract interfaces), and "type", "file", "module", and "program" (which are self-explanatory).
+- `b` (optional) is `a`'s type of Fortran construct. This is necessary if you have multiple items with the same name (such as a type and its public constructor). If multiple items with the same name exist and `b` is not specified then FORD's behaviour is undefined; it will link to the first of those items which it finds. The available options are "procedure", "subroutine", "function", "proc" (all of which are interchangeable and specify a procedure), "interface", "absinterface" (both of which are for abstract interfaces), "block" (for 
+the legacy `block data` program unit), and "type", "file", "module", and "program" (which are self-explanatory).
 - `c` (optional) specifies an item within `a` which is to be linked to. The link's target will be `c`'s location on `a`'s page. If `c` is not present then the colon in the link must be omitted.
-- `d` (optional, `c` must also be present) is `c`'s type of Fortran construct. It can be used in the same manner as `b`, but has different options. These are "variable", "type", "constructor", "interface", "absinterface" (abstract interface), "subroutine", "function", "final" (finalization procedure), "bound" (type-bound procedure), "modproc" (module procedure in a generic interface block). None of these options are interchangeable. If no description is given then its meaning should be self-explanatory. If you specify an option that can not exist within `a` (for example, if `a` is a module and `c` is "bound") then a warning message is issued and the link is not generated.
+- `d` (optional, `c` must also be present) is `c`'s type of Fortran construct. It can be used in the same manner as `b`, but has different options. These are "variable", "type", "constructor", "interface", "absinterface" (abstract interface), "subroutine", "function", "final" (finalization procedure), "bound" (type-bound procedure), "modproc" (module procedure in a generic interface block), and "common". None of these options are interchangeable. If no description is given then its meaning should be self-explanatory. If you specify an option that can not exist within `a` (for example, if `a` is a module and `c` is "bound") then a warning message is issued and the link is not generated.
 
 If you have an overridden constructor a derived type, then it is strongly recommended that you specify `b`
 should you wish to link to either of them. Otherwise FORD will not know whether you are referring to the
