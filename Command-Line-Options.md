@@ -1,14 +1,13 @@
 The command-line interface is given below:
 
 ```
-usage: ford.py [-h] [-d PROJECT_DIR] [-p PAGE_DIR] [-o OUTPUT_DIR]
-               [-s CSS] [--exclude EXCLUDE] [--exclude_dir EXCLUDE_DIR]
-               [-e EXTENSIONS] [-m MACRO] [-w] [--no-search] [-q] [-V] 
-               [--debug]
-               project_file
+usage: ford [-h] [-d SRC_DIR] [-p PAGE_DIR] [-o OUTPUT_DIR] [-s CSS]
+            [--exclude EXCLUDE] [--exclude_dir EXCLUDE_DIR] [-e EXTENSIONS]
+            [-m MACRO] [-w] [--no-search] [-q] [-V] [--debug] [-I INCLUDE]
+            project_file
 ```
 
-####PROJECT\_DIR
+####SRC\_DIR
 The directory where the source-files are to be found for
 this project. This must not be a subdirectory of the OUTPUT\_DIR (see
 below). This option may be repeated to specify multiple project directories.
@@ -32,8 +31,13 @@ not the full path. This option may be repeated to specify multiple
 files to be excluded.
 ####EXTENSIONS
 File extensions which will be read by FORD for documentation. This
-option may be repeated to specify multiple extensions.
-(_default:_ f90, f95, f03, f08, F90, F95, F03, F08)
+option may be repeated to specify multiple extensions. These extensions
+are only for free-form code. Extensions for fixed-form code may be
+specified in the [project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#fixed_extensions).
+(_default:_ f90, f95, f03, f08, f15, F90, F95, F03, F08, F15)
+####INCLUDE
+Directory in which to search for include files, used either by the preprocessor or Fortran's
+intrinsic `include` function. This option may be repeated to specify multiple include directories.
 ####MACRO
 Macros of the form `mac-name` or `mac-name=mac-value` to be used when
 [preprocessing](https://github.com/cmacmackin/ford/wiki/Project-File-Options#preprocess)
