@@ -31,7 +31,7 @@ index page. This will be processed by Markdown before being used.
 The URL at which the documentation will be available. If
 left blank then relative URLs will be used for links. This can be used within
 any documentation with the macro ``|url|``. (_default:_ blank, i.e. relative links)
-####project\_dir
+####src\_dir
 The directories where the source-files are to be
 found for this project. These must not be a subdirectory of the output\_dir (see
 below). Multiple directories can be listed, each on their own line.
@@ -63,7 +63,17 @@ when parsing your documentation. For example, 'markdown.extensions.toc'. Note
 that Markdown-Extra, CodeHilite, and Meta-Data are loaded by default.
 ####extensions
 File extensions which will be read by FORD for documentation. Each extension
-must be on its own line. (_default:_ f90, f95, f03, f08, F90, F95, F03, F08)
+must be on its own line. These extensions are only for free-form code; see 
+[below](https://github.com/cmacmackin/ford/wiki/Project-File-Options#fixed_extensions) for fixed-form
+extensions. (_default:_ f90, f95, f03, f08, f15, F90, F95, F03, F08, F15)
+####fixed_extensions
+File extensions which will be read by FORD for documentation, with the files containing
+fixed-form code. (_default_: f, for, F, FOR)
+####fpp_extensions
+File extensions which should be preprocessed prior to further analysis. If the extension
+is not specified in [extensions](https://github.com/cmacmackin/ford/wiki/Project-File-Options#extensions)
+or [fixed_extensions](https://github.com/cmacmackin/ford/wiki/Project-File-Options#fixed_extensions)
+then the file will be assumed to be free-form. (_default:_ F90, F95, F03, F08, F15, F, FOR)
 ####exclude
 Source files which should not be included in documentation. Each excluded file
 must be on its own line. Provide only the file-name, not the full path.
@@ -80,10 +90,13 @@ Multiple values may be provided, each on its own line. Each entry should consist
 extension of the file-type to be documented, a space, and then the character(s) designating
 a comment within such a file. Only single-line comments are supported.
 ####preprocess
-If set to 'true', then any files with extensions in which all letters are upper case
+If set to 'true', then any files with extensions in 
+[fpp_extensions](https://github.com/cmacmackin/ford/wiki/Project-File-Options#fpp_extensions)
 will be passed through the specified preprocessor, CPP by default. (_default:_ true)
 ####preprocessor
-The preproccessor command to use on files with capitalized suffixes. Can include flags as needed. Macros and include paths specified in the project file will automatically be appended using the CPP interface, which is fairly standard. (_default_: cpp -traditional-cpp -E)
+The preproccessor command to use on files with extensions in 
+[fpp_extensions](https://github.com/cmacmackin/ford/wiki/Project-File-Options#fpp_extensions). 
+Can include flags as needed. Macros and include paths specified in the project file will automatically be appended using the CPP interface, which is fairly standard. (_default_: cpp -traditional-cpp -E)
 ####macro
 Macros to be provided to the C preprocessor when applying it to source files. Can take the form
 `mac-name` or `mac-name=mac-value`. Each macro must appear on its own line.
