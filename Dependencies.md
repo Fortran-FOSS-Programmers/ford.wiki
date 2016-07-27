@@ -6,6 +6,7 @@ In addition to the standard Python libraries, the following modules are needed:
 - [Markdown](https://pythonhosted.org/Markdown/)
 - [Beautiful Soup](http://www.crummy.com/software/BeautifulSoup/bs4/doc/)
 - [Markdown-Include](https://pypi.python.org/pypi/markdown-include)
+- [MD-Environ](https://pypi.python.org/pypi/md-environ)
 - [graphviz](https://pypi.python.org/pypi/graphviz) (requires the [Graphviz](http://graphviz.org/) binary to be installed as well)
 
 All of these (except the Graphviz binary) can be installed via pip. If
