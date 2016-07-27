@@ -1,3 +1,8 @@
+##Version 5.0.4
+Bug fixes:
+- favicon path now evaluated relative to project file, as intended
+- custom CSS path now evaluated relative to project file, as intended
+
 ##Version 5.0.3
 Bug fixes:
 - Paths specified as command line arguments now evaluated relative to PWD, as intended
