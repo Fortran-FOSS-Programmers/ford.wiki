@@ -34,29 +34,34 @@ any documentation with the macro ``|url|``. (_default:_ blank, i.e. relative lin
 ####src\_dir
 The directories where the source-files are to be
 found for this project. These must not be a subdirectory of the output\_dir (see
-below). Multiple directories can be listed, each on their own line.
+below). Multiple directories can be listed, each on their own line. Evaluated relative
+to the location of the project file.
 (_default:_ ./src)
 ####output\_dir
 The directory where the project output will be placed.
-**Any content already present there will be deleted.** (_default:_ ./doc)
+**Any content already present there will be deleted.**  Evaluated relative
+to the location of the project file. (_default:_ ./doc)
 ####media\_dir
 A directory containing any images or other content which
 you will use or link to in your documentation. This will be placed at the root
 of your documentation file-tree, with the name "media". The URL of this
 directory can be accessed within your documentation using the macro ``|media|``.
+Evaluated relative to the location of the project file.
 ####md\_base\_dir
 The directory relative to which any "included" Markdown
 files' paths are specified. (_default:_ directory containing the project
-file.)
+file.) Evaluated relative to the location of the project file.
 ####page_dir
 A directory containing markdown files to be processed into individuals pages
-within the documentation. See [[Writing Pages]] for details.
+within the documentation. See [[Writing Pages]] for details. Evaluated relative
+to the location of the project file.
 ####graph_dir
 A directory where, if it is specified and `graphs` is set to `true`, SVG and graphviz copies
 of all graphs for your project will be placed. Note that name mangling is applied to the filenames.
+Evaluated relative to the location of the project file.
 ####css
 The path to a custom style-sheet which can be used to modify the
-appearance of the output.
+appearance of the output. Evaluated relative to the location of the project file.
 ####md\_extensions
 The name of any Markdown extensions which you wish to be used
 when parsing your documentation. For example, 'markdown.extensions.toc'. Note
@@ -103,7 +108,7 @@ Macros to be provided to the C preprocessor when applying it to source files. Ca
 ####include
 Directories in which the C preprocessor searches for any `#include`ed files, such as headers. These
 directories will also be searched for files loaded using Fortran's intrinsic `include` statement. Each
-directory must appear on its own line. 
+directory must appear on its own line. Evaluated relative to the location of the project file.
 ####warn
 If 'true', FORD will print warning messages for any 
 undocumented items which it encounters and any time it can not find the source code for
@@ -245,6 +250,7 @@ The URL of the BitBucket repository for this project.
 ####favicon
 The path to a custom favicon which will be used by the HTML
 documentation. If left blank, it will default to an icon for FORD.
+Evaluated relative to the location of the project file.
 ####project\_sourceforge
 The Sourceforge repository for this project.  
 ####project\_download
