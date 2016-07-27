@@ -1,3 +1,8 @@
+##Version 5.0.3
+Bug fixes:
+- Paths specified as command line arguments now evaluated relative to PWD, as intended
+- Processing of permission attributes for variables (specified after declaration) no longer causes error
+
 ##Version 5.0.2
 Bug fixes:
 - Fixed issue where all of the `@note`, `@todo`, `@warning`, and `@bug` environments were labelled as "Note" (Issue #152)
