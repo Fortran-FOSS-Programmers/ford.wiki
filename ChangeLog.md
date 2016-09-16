@@ -1,3 +1,4 @@
+##Version 5.0.6
 Bug fix:
 - Fixed regression introduced in v5.0.5 causing FORD to crash when using Python 3 (PR #170)
 
