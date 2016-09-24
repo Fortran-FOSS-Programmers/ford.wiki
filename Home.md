@@ -14,11 +14,13 @@ also be true for earlier versions, but no guarantees are provided.
   ([Documentation](http://szaghi.github.io/FLAP/index.html))
 - [VTKFortran](https://github.com/szaghi/VTKFortran)
   ([Documentation](http://szaghi.github.io/VTKFortran/index.html))
-- [bspline-fortran](https://github.com/jacobwilliams/bspline-fortran) ([Documentation](http://jacobwilliams.github.io/bspline-fortran/))
-- [PlPlotLib](http://github.com/hornekyle/PlPlotLib)
-  ([Documentation](http://hornekyle.github.io/PlPlotLib))
+- [bspline-fortran](https://github.com/jacobwilliams/bspline-fortran)
+  ([Documentation](http://jacobwilliams.github.io/bspline-fortran/))
+- [CommonModules](http://github.com/hornekyle/CommonModules)
+  ([Documentation](http://hornekyle.github.io/CommonModules))
 - [Aotus](https://bitbucket.org/apesteam/aotus)
   ([Documentation](https://geb.sts.nt.uni-siegen.de/doxy/aotus/))
-- [fBlog](http://sourceforge.net/projects/fortranblog/) ([Documentation](http://oceamer.com/~denis/))
+- [fBlog](http://sourceforge.net/projects/fortranblog/)
+  ([Documentation](http://oceamer.com/~denis/))
 
 If you are using FORD in one of your projects, feel free to add it here.
