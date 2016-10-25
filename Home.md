@@ -22,5 +22,7 @@ also be true for earlier versions, but no guarantees are provided.
   ([Documentation](https://geb.sts.nt.uni-siegen.de/doxy/aotus/))
 - [fBlog](http://sourceforge.net/projects/fortranblog/)
   ([Documentation](http://oceamer.com/~denis/))
+- [CSVIO-f90](http://gitlab.com/jordi.torne/csvio-f90)
+  ([Documentation](http://jordi.torne.gitlab.io/csvio-f90))
 
 If you are using FORD in one of your projects, feel free to add it here.
