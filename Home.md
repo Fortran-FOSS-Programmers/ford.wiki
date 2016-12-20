@@ -24,5 +24,7 @@ also be true for earlier versions, but no guarantees are provided.
   ([Documentation](http://oceamer.com/~denis/))
 - [CSVIO-f90](http://gitlab.com/jordi.torne/csvio-f90)
   ([Documentation](http://jordi.torne.gitlab.io/csvio-f90))
+- [FIDASIM](https://github.com/D3DEnergetic/FIDASIM)
+  ([Documentation](http://d3denergetic.github.io/FIDASIM/index.html))
 
 If you are using FORD in one of your projects, feel free to add it here.
