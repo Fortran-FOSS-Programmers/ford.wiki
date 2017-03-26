@@ -6,7 +6,7 @@ to any company or individual associated with cars.
 This manual provides information for the lastest version. Much of the information may
 also be true for earlier versions, but no guarantees are provided.
 
-##Some Projects Using FORD
+## Some Projects Using FORD
 
 - [JSON-Fortran](https://github.com/jacobwilliams/json-fortran)
   ([Documentation](http://jacobwilliams.github.io/json-fortran))
