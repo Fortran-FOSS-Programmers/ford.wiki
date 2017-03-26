@@ -1,5 +1,5 @@
-##[[FORD User Documentation|Home]]
-###Introduction
+## [[FORD User Documentation|Home]]
+### Introduction
  - [[About]]
  - [[Capabilities]]
  - [[Bug Reporting]]
@@ -7,18 +7,18 @@
  - [[License]]
  - [[ToDo]]
 
-###Installation
+### Installation
  - [[Installing|Installation]]
  - [[Dependencies]]
 
-###Use
+### Use
  - [[Writing Documentation]]
  - [[Documentation Meta Data]]
  - [[Writing Pages]]
  - [[Running Ford]]
  - [[Limitations]]
 
-###Options and Settings
+### Options and Settings
  - [[Command Line Options]]
  - [[Project File Options]]
 
