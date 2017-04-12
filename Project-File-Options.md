@@ -23,10 +23,12 @@ are included in the description, if they exist.
 
 ####project
 The name of this project. (_default:_ Fortran Project)
+
 ####summary
 A summary of the description of your project. If present
 it will be printed in a "Jumbotron" element at the top of the documentation
 index page. This will be processed by Markdown before being used.
+
 ####project\_url
 The URL at which the documentation will be available. If
 left blank then relative URLs will be used for links. This can be used within
