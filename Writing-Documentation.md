@@ -177,7 +177,7 @@ If you have an overridden constructor a derived type, then it is strongly recomm
 should you wish to link to either of them. Otherwise FORD will not know whether you are referring to the
 derived type itself or the interface for its constructor.
 
-##Non-Fortran Source Files
+## Non-Fortran Source Files
 As of version 4.5.0, FORD now offers limited support for non-Fortran source files. While it will not analyze
 the code within such files, it can extract documentation for the file as a whole and display it on its own
 page, as done for Fortran source files. An attempt will also be made to apply syntax highlighting to the
