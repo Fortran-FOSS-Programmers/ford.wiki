@@ -16,7 +16,7 @@ Paths are evaluated relative to the PWD.
 
 #### PAGE\_DIR
 A directory containing markdown files to be processed into individuals pages within the documentation. See [[Writing Pages]] for details. Paths are evaluated relative to the PWD.
-####OUTPUT\_DIR
+#### OUTPUT\_DIR
 The directory where the project output will be placed.
 **Any content already present there will be deleted.** Paths are evaluated relative to the PWD.
 (_default:_ ./doc)
