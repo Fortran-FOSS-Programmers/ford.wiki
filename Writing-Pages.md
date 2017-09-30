@@ -2,7 +2,7 @@ If a `page_dir` is specified in the metadata of your project file, then FORD wil
 pages from the contents of this directory. These pages will not be associated with any source code.
 The "homepage" for this documentation will be a file by the name of `index.md` in `page_dir`.
 
-##Writing Pages
+## Writing Pages
 Pages are written in Markdown and their files must have the extension `.md` (otherwise they 
 will not be processed). All of the same Markdown extensions will be available here as were
 when processing the project description and any documentation. Files may have the following
@@ -15,7 +15,7 @@ metadata:
 [Links](https://github.com/cmacmackin/ford/wiki/Writing-Documentation#links) to the 
 documentation can be used in the same was as from within the documentation.
 
-##Hierarchy
+## Hierarchy
 It is possible to have subpages, nested to an arbitrary level. This is achieved using the directory
 hierarchy within `page_dir`. Each directory represents a page and all of its subpages. The page
 which a directory represents must have the file-name `index.md`, or else that directory will be
