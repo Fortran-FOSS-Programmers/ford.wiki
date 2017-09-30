@@ -1,8 +1,8 @@
-##Version 5.0.6
+## Version 5.0.6
 Bug fix:
 - Fixed regression introduced in v5.0.5 causing FORD to crash when using Python 3 (PR #170)
 
-##Version 5.0.5
+## Version 5.0.5
 Bug fixes:
 - Fixed `exclude_dir` settings being ignored (Issue #155)
 - Fixed FORD counting zero total lines of files and producing a `ZeroDivisionError` for libraries with no program (Issue #160)
@@ -10,27 +10,27 @@ Bug fixes:
 - Fixed `NameError` arising in the graphs module when graphviz is not installed (Issue #166)
 - Updated dependencies to require version of beautifulsoup4 which won't encounter an error when using LXML in projects with graphs (Issue #154)
 
-##Version 5.0.4
+## Version 5.0.4
 Bug fixes:
 - favicon path now evaluated relative to project file, as intended
 - custom CSS path now evaluated relative to project file, as intended
 
-##Version 5.0.3
+## Version 5.0.3
 Bug fixes:
 - Paths specified as command line arguments now evaluated relative to PWD, as intended
 - Processing of permission attributes for variables (specified after declaration) no longer causes error
 
-##Version 5.0.2
+## Version 5.0.2
 Bug fixes:
 - Fixed issue where all of the `@note`, `@todo`, `@warning`, and `@bug` environments were labelled as "Note" (Issue #152)
 - Fixed incompatibilities with Python 3 introduced in [Version 5.0.0](version-500) (Issue #153) 
 
-##Version 5.0.1
+## Version 5.0.1
 Bug fixes:
 - Extensions `.F` and `.FOR` now indicate preprocessed _fixed-form_ files, as intended
 - Public inherited derived type components now shown, as intended
 
-##Version 5.0.0
+## Version 5.0.0
 This is a major release and thus has some non-backwards compatible changes, although every effort has been made to keep them minor.
 
 - **The `project_dir` option in the project file is now `src_dir`**
@@ -59,19 +59,19 @@ Bug Fixes and Miscellaneous:
 - Improved layouts when summarizing procedures
 - Improved descriptions of where time is spent while making documents
 
-##Version 4.6.2
+## Version 4.6.2
 Bug fixes:
 - Will no longer crash on FORTRAN77 `block data` construct, although these will not be documented yet, either (Issue #147)
 - Links to source files will now work (Issues #124, #145)
 - Derived types whose names start with `is` will no longer cause FORD to crash (Issue #148)
 - Preprocessor (`cpp`) now sees the `__GFORTRAN__` macro as being defined, consistent with its behaviour using traditional mode (Issue #139)
 
-##Version 4.6.1
+## Version 4.6.1
 Bug fixes:
 - Regression causing MathJax not to work when viewing files locally now fixed (Issue #141)
 - Modules now analyzed in proper order even when containing procedures using other modules (Issue #138)
 
-##Version 4.6.0
+## Version 4.6.0
 New features:
 - Arbitrary [preprocessor](https://github.com/cmacmackin/ford/wiki/Project-File-Options#preprocessor) can now be specified (Issue #117, PR #129)
 - CPP now used as default preprocessor instead of gfortran, as former is more widespread (note that this should not 
@@ -96,11 +96,11 @@ Bug fixes:
 - MathJax now works for both HTTP and HTTPS (PR #126)
 
 
-##Version 4.5.4
+## Version 4.5.4
 Bug fix:
 - FORD no longer raises an error if it encounters an empty generic interface
 
-##Version 4.5.3
+## Version 4.5.3
 Bug fixes:
 - Fixed bug where FORD would not recognise procedure attributes when uppercase (Issue #107)
 - Fixed failure to recognise end of interface if interface name contains brackets, for instance because it
@@ -112,7 +112,7 @@ Bug fixes:
 - Fixed bug causing FORD to crash when checking deferred status of inherited type-bound procedures (Issue #107)
 - Will no longer crash when printing documentation for deferred generic type-bound procedures (Issue #107)
 
-##Version 4.5.2
+## Version 4.5.2
 Various bugfixes:
 - Documentation next to the `final` statement in a type definition now included with the information on the destructor (Issue #109)
 - Fixed bug causing all spaces to be removed from the end of a line if that line is continued. This meant that the last token on one line and the first on the next would be combined, causing errors (part of Issue #107). 
@@ -122,10 +122,10 @@ Various bugfixes:
 - Fixed potential problem that a constructor could be considered `private` by FORD when the corresponding derived type is `public`
 - Fixed regression causing ancestor types not to be properly recognized and linked to if they are in a different module.
 
-##Version 4.5.1
+## Version 4.5.1
 Bugfix: Typo corrected which was causing FORD to crash when analyzing interfaces located within programs. See Issue #101.
 
-##Version 4.5.0
+## Version 4.5.0
 New features:
 - support for Fortran's `include` statements, which search in the directory containing the file and in the include-directories (Issue #94)
 - limited support for the 2008 standard's `block` constructs, with variables declared within a block not listed (Issue #96)
@@ -138,7 +138,7 @@ Bug fixes:
 - improved handling of `exclude_dir`, so that it won't fail for certain cases (Issue #95) and so that it will now also ignore subdirectories
 - can now catch `use` statements within procedures nested arbitrarily deep within other procedures, programs, and modules
 
-##Version 4.4.0
+## Version 4.4.0
 Improvements:
 - FORD can now handle custom include-paths for preprocessed files. These are specified in the project file
 using the [include](https://github.com/cmacmackin/ford/wiki/Project-File-Options#include) setting. (Issue #90)
@@ -150,7 +150,7 @@ Bug fixes:
 - Fixed bug causing information about generic type-bound procedures to be left blank (Issue #92)
 - Long names will no longer overflow the sidebar, but will be truncated and given ellipsis dots
 
-##Version 4.3.0
+## Version 4.3.0
 Improvements:
 - Added ability to pan and zoom on large graphs (Issue #87)
 - Added support for enumerators (Issue #88)
@@ -163,10 +163,10 @@ Bug Fixes:
 - Removed from spaces from recorded names of intrinsic procedures (70e3d1e5)
 - FORD no longer crashes if the Graphviz binaries are not installed
 
-##Version 4.2.3
+## Version 4.2.3
 Added `graphviz` package as a dependency.
 
-##Version 4.2.2
+## Version 4.2.2
 Various bugfixes:
 - Fixed attribute statements not being correctly parsed and could be misidentified as function calls ([Issue 76](https://github.com/cmacmackin/ford/issues/76))
 - Fixed functions not being recognized if `result()` was placed after `bind(c)` ([Issue 77](https://github.com/cmacmackin/ford/issues/77))
@@ -176,10 +176,10 @@ Various bugfixes:
 - Dummy arguments with no `intent` now allowed ([Pull Request 80](https://github.com/cmacmackin/ford/pull/80))
 - `name='...'` now being noted in `bind(c)`
 
-##Version 4.2.1
+## Version 4.2.1
 Fixed bugs in graph-generating which occurred if call-graphs had circular dependencies. Also changed the program-flow slightly so as to run faster when graphs are not being generated. Finally, fixed a mistake which meant that backtraces would not be produced during generation of documentation, even if `--debug` was used.
 
-##Version 4.2.0
+## Version 4.2.0
 New features:
 - Ability to produce [graphs](https://github.com/cmacmackin/ford/wiki/Project-File-Options#graph) describing:
   - module dependencies
@@ -200,7 +200,7 @@ Code refactoring:
 - Moved argument parsing and configuration processing to separate method from `main()`
 - Entry point is now `run()` which gets configurations and passes them to `main()`
 
-##Version 4.1.0
+## Version 4.1.0
 New features:
 - adds support for submodules (a Fortran 2008 feature)
 - improved display of abstract derived types (previously there was no indication that they were abstract) and their deferred type-bound procedures (will show the required interface, if one is specified) ([Issue 68](https://github.com/cmacmackin/ford/issues/68))
@@ -212,9 +212,9 @@ Bug fixes:
 - fixed broken links to overloaded operators ([Issue 67](https://github.com/cmacmackin/ford/issues/67))
 - fixed a regression which caused procedure arguments to be listed in an order different from that found in the source code ([Issue 64](https://github.com/cmacmackin/ford/issues/67))
 
-##Version 4.0.1
+## Version 4.0.1
 Fixed a bug which caused FORD to try to interpret the `class default` statement in a `select type` construct as a variable declaration.
-##Version 4.0.0
+## Version 4.0.0
 Non-backwards compatible changes:
 - Removed `-v`/`--verbose` and `--no-warn` from CLI, as they were unnecessary
 - Changed the default `predocmark_alt` from `#` to `|`
@@ -243,18 +243,18 @@ Bug fixes:
 - Fixed a warning which was sometimes raised by Beautiful Soup 
   ([Issue 59](https://github.com/cmacmackin/ford/issues/59))
 
-##Version 3.1.0
+## Version 3.1.0
 Fixed bugs causing certain files (e.g. CSS and JavaScript) to appear to never be updated. This can be problematic with certain build systems. Also fixed an error which caused the pages feature to be unable to copy sub-directories. Finally, fixed an issue which could have potentially broken the command-line `-w`/`--warn` option.
 
 Added a `-q`/`--quiet` option to the CLI (as well as a `quiet` setting for project file metadata) which suppresses all output from FORD.
 
-##Version 3.0.2
+## Version 3.0.2
 Fixed bug in link to a single source file in the main menu, if the file name contained an uppercase letter.
 
-##Version 3.0.1
+## Version 3.0.1
 Fixed errors when documentation followed alternative documentation. Also added checks to ensure that none of the docmarks are the same. This was supposed to be in the previous release, but was overlooked.
 
-##Version 3.0.0
+## Version 3.0.0
 - Added option to exclude contents of [directories](https://github.com/cmacmackin/ford/wiki/Project-File-Options#exclude_dir)
 - Fixed a bug in creating output files in Windows
 - Now preprocesses code from files whose extensions indicate that this is necessary, prior
@@ -269,7 +269,7 @@ Fixed errors when documentation followed alternative documentation. Also added c
   respectively.
 - Improved support for parsing type-bound procedures.
 
-##Version 2.1.0
+## Version 2.1.0
 - Added support for [linking](https://github.com/cmacmackin/ford/wiki/Writing-Documentation#links)
   to other parts of the documentation. 
 - Introduced option to include a procedure's, derived type's, or programs's
@@ -288,7 +288,7 @@ Fixed errors when documentation followed alternative documentation. Also added c
   or [after](https://github.com/cmacmackin/ford/wiki/Project-File-Options#docmark_alt)
   whatever item is to be documented.
 
-##Version 2.0.0
+## Version 2.0.0
 - Altered the CLI so that the Python argparse help message is more accurate
 - Added support for extra variable types (useful when software uses certain libraries)
 - Fixed handling of abstract interfaces, so that they are now treated as distinct from normal
@@ -302,7 +302,7 @@ Fixed errors when documentation followed alternative documentation. Also added c
 - Added ability to recognize implicitly declared arguments
 - Added F90, F95, F03, F08 to list of default extensions to scan
 
-##Version 1.1.0
+## Version 1.1.0
 - Added support for Python3 (thanks to [Jacob Williams](https://github.com/jacobwilliams) for implementing
   this)
 - Added a `-V`/`--version` option to the command line interface, so that you can check which version of FORD
@@ -310,17 +310,17 @@ Fixed errors when documentation followed alternative documentation. Also added c
 - Fixed a regression where FORD was looking for any included markdown files relative to where it was being
   run, rather than relative to the project file.
 
-##Version 1.0.1
+## Version 1.0.1
 
 - Fixed a bug which was causing FORD to crash in some circumstances when handling abstract interfaces. This bug would likely have also been present for the handling of interfaces to non-module procedures.
 
-##Version 1.0.0
+## Version 1.0.0
 
 - Formal adoption of semantic versioning. The API, as described here, should now be considered stable.
 - Ability to specify documentation preceding the code which it is documenting (thanks to [mrestelli](https://github.com/mrestelli) for contributing that improvement).
 - Small bug fixes.
 
-##Version 0.5
+## Version 0.5
 
 - Fixed a problem in reader.py which caused it to split lines even if
   semi-colons were within strings.
