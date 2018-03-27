@@ -115,7 +115,8 @@ must be on its own line. Provide only the file-name, not the full path.
 **exclude\_dir**
 
 Directories whose contents should not be included in documentation. Each excluded
-directory must be on its own line. Provide only the directory name.
+directory must be on its own line. Provide the relative path to directory from the
+top level project file.
 
 **extra\_vartypes**
 
