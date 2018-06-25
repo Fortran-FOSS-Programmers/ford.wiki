@@ -18,6 +18,22 @@ Project file options will be overriden by [[Command Line Options]].See
 [./example-project-file.md](https://github.com/cmacmackin/ford/blob/master/example-project-file.md)
 for a sample project file.
 
+*N.B.!*: Markdown comments must not appear within the meta data section! Typical markdown commenting strategies may be used within the markdown body of the project file, BUT NOT WITHIN THE META-DATA SECTION! After declaring meta-data HTML block comments of the form 
+
+```html
+<!-- This is a multi line
+comment!
+
+wow
+-->
+```
+
+or markdown phony link comments may be used:
+
+```
+[comment 1 goes here, this will declare a phony link target. Just make sure not to reference the null anchor]:#
+```
+
 The options which can be specified in the meta-data are listed below. Defaults
 are included in the description, if they exist.
 
