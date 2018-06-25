@@ -30,3 +30,9 @@ Alternatively, on Mac OS X, FORD can be installed with the [Homebrew](http://bre
 If you prefer to install the current development `master` branch directly from github use:
 
     brew install --HEAD FORD
+
+To install FORD from source, e.g., from the git repository if you want to test the latest master branch or a pull request, please checkout the branch/commit you want to install or download a source archive from https://github.com/cmacmackin/ford/releases and then run:
+
+    python2 ./setup.py install
+
+from the projects root directory.
