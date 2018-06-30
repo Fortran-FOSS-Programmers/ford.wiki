@@ -2,8 +2,9 @@ The command-line interface is given below:
 
 ```
 usage: ford [-h] [-d SRC_DIR] [-p PAGE_DIR] [-o OUTPUT_DIR] [-s CSS]
-            [--exclude EXCLUDE] [--exclude_dir EXCLUDE_DIR] [-e EXTENSIONS]
-            [-m MACRO] [-w] [--no-search] [-q] [-V] [--debug] [-I INCLUDE]
+            [-r REVISION] [--exclude EXCLUDE] [--exclude_dir EXCLUDE_DIR]
+            [-e EXTENSIONS] [-m MACRO] [-w] [--no-search] [-q] [-V] [--debug]
+            [-I INCLUDE]
             project_file
 ```
 
@@ -24,6 +25,9 @@ The directory where the project output will be placed.
 #### CSS
 The path to a custom style-sheet which can be used to modify the
 appearance of the output. Paths are evaluated relative to the PWD.
+
+#### REVISION
+The name of the source code revision being documented.
 
 #### EXCLUDE
 A source file which should not be docuemnted. Provide only the file-name,
