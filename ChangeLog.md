@@ -1,13 +1,12 @@
 ##Version 6.0.0
 Long overdue, this release contains numerous bug fixes and new features contributed by users.
 
-The `exclude_dir` project file option is now recursive (e.g., all subdirectories are exlcuded). This was always the intended behaviour, but a bug prevented it from working. It has the potential to break some people's builds if they relied on it being non-recursive. (Issue #177, PR #194)
+The `exclude_dir` project file option is now recursive (e.g., all subdirectories are excluded). This was always the intended behaviour, but a bug prevented it from working. It has the potential to break some people's builds if they relied on it being non-recursive. (Issue #177, PR #194)
 
 New Features:
 - Ability to read fixed-form source files with unlimited line length (Issue #208)
 - Ability to explicitly specify a lexer for syntax highlighting of non-Fortran source files (Issue #203, PR #217)
-- Introduction of a maximum graph depth to improve performance generating graphs of large projects (Issue #176, PR #197, #216)
-- Something about a minimum graph depth and the table display FIXME (PR #197, PR #218)
+- Introduction of controls on graph sizes and depth to improve performance generating graphs of large projects (Issue #176, PR #197, #216, #218)
 - Option not to include copies of source files in documentation (Issue #172, PR #241)
 - New option to set custom MathJax configurations (PR #195)
 - Option to specify which revision of your code the documentation is for (PR #197)
