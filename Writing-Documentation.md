@@ -201,3 +201,8 @@ extra_filetypes: c   //
 To write documentation in these files, simply place one of the usual documentation characters after the 
 specified comment characters. Note that the default documentation marker could cause problems in source files
 using a "shebang" at the start.
+
+**Experimental:** You can now explicitly specify the [lexer](http://pygments.org/docs/lexers/) for syntax highlighing by adding its name next to the comment symbol:
+```
+extra_filetypes: inc ! fortran.FortranFixedLexer
+```
