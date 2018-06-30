@@ -239,6 +239,9 @@ in future releases.
 
 File extensions which will be read by FORD for documentation, with the files containing
 
+#### fixed_length_limit
+
+If false, fixed-form code lines are read in their entire length. Otherwise anything after the 72nd column is ignored. (_default:_ true)
 
 ## Preprocessing
 
@@ -365,6 +368,10 @@ using, for example, the PETSc library. Each variable type must be on its own lin
 If `true` then convert all non-string and non-comment source code to lower case prior to
 analyzing. (_default_: `false`)
 
+#### mathjax\_config
+
+The path to a JavaScript file containing [settings for MathJax](https://docs.mathjax.org/en/latest/configuration.html#using-plain-javascript). This might be used to, e.g., [define TeX macros](https://docs.mathjax.org/en/latest/tex.html#defining-tex-macros).
+
 #### md\_extensions
 
 The name of any Markdown extensions which you wish to be used
@@ -382,6 +389,10 @@ If `false` then the local variables, derived types, etc. within public procedure
 It can be overriden locally in the 
 [documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#proc_internals).
 (_default_: `true`)
+
+#### revision
+
+The name of the particular revision of your code/documentation, to be printed in the footer below the license and copyright year.
 
 #### search
 
@@ -461,6 +472,15 @@ for a given item in the code using the
 [documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#graph). (_default:_
 `false`)
 
+#### graph\_maxdepth
+
+The maximum number of recursions to make when analysing graph structures. For large projects, producing graphs can be prohibitively time-consuming and the graphs confusing and unreadable if full recursion is used, so you may wish to set the maximum to be only a few levels. (_default:_ 10000)
+
+#### graph\_maxnodes
+
+The maximum number of nodes which may be displayed in a graph. For large projects, graphs become unreadable if they contain too many nodes. A graph's depth will be reduced to keep the number of nodes below this maximum or, if the even a depth of one would result in more nodes than the maximum, it will be restructured to give a clearer visualisation. (_default:_ 100000000)
+
+
 
 ## Output
 
@@ -479,14 +499,24 @@ of all graphs for your project will be placed. Note that name mangling is applie
 Evaluated relative to the location of the project file.
 
 
-## Runtime Behaviour
+## Run-Time Behaviour
+
+Miscellaneous options determining how FORD is run and its output.
+
+#### dbg
+
+Allows FORD to crash and display a Python backtrace if an error is encountered when parsing a file.
+
+#### parallel
+
+The number of CPUs to in multithreading. 0 indicates that the code should be run in serial. (_default:_ number of cores on the computer)
+
+#### quiet
+
+If 'true', FORD will suppress all output documenting its progress. (_default:_ false)
 
 #### warn
 
 If 'true', FORD will print warning messages for any 
 undocumented items which it encounters and any time it can not find the source code for
 some item where it is requested as part of the documentation. (_default:_ false)
-
-#### quiet
-
-If 'true', FORD will suppress all output documenting its progress. (_default:_ false)
