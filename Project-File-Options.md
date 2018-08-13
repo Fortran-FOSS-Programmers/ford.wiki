@@ -173,7 +173,6 @@ top level project file.
 Directories in which the C preprocessor searches for any `#include`ed files, such as headers. These
 directories will also be searched for files loaded using Fortran's intrinsic `include` statement. Each
 directory must appear on its own line. Evaluated relative to the location of the project file.
-fixed-form code. (_default_: f, for, F, FOR)
 
 #### media\_dir
 
@@ -237,7 +236,7 @@ in future releases.
 
 #### fixed_extensions
 
-File extensions which will be read by FORD for documentation, with the files containing
+File extensions which will be read by FORD for documentation, with the files containing fixed-form code. (_default_: f, for, F, FOR)
 
 #### fixed_length_limit
 
