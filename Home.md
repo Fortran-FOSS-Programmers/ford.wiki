@@ -28,5 +28,7 @@ also be true for earlier versions, but no guarantees are provided.
   ([Documentation](http://d3denergetic.github.io/FIDASIM/index.html))
 - [Forpy](https://github.com/ylikx/forpy)
   ([Documentation](https://ylikx.github.io/forpy/index.html))
+- [FaiNumber-Fortran](https://github.com/kevinhng86/faiNumber-Fortran)
+  ([Documentation](https://lib.fai.host/fortran/faiNumber/v1/))
 
 If you are using FORD in one of your projects, feel free to add it here.
