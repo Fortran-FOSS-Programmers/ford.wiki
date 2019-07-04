@@ -47,17 +47,17 @@ use the first paragraph of the body of your documentation.
 If this is present and set to 'true' then a label saying "Deprecated" will be
 placed in the documentation.
 #### display
-Overrides the global display settings specified in the [project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#display). It instructs FORD
+Overrides the global display settings specified in the [project file](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#display). It instructs FORD
 what items to display documentation for. Options are 'public', 'private', 'protected',
  or any combination of those three. Additionally, 'none' specifies that nothing contained
 within this item should have its documentation displayed (although the item's own documentation
 will still be displayed). The option 'none' is ignored in  source files. Options will
 be inherited by any contents of this item.
 #### proc_internals
-Overrides the global setting specified in the [project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#proc_internals) indicating whether to display the local variables, derived types, etc. within
+Overrides the global setting specified in the [project file](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#proc_internals) indicating whether to display the local variables, derived types, etc. within
 this procedure. May be `true` or `false`. `false` is equivalent to settign `display: none`.
 #### source
-Overrides the global source settings specified in the [project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#source). If 'true',
+Overrides the global source settings specified in the [project file](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#source). If 'true',
 then the syntax-highlighted source code for this item will be displayed at the bottom of its page of
 documentation. Note that this only applies for procedures, programs, and derived
 types. Further note that FORD will not be able to extract the source code
@@ -76,12 +76,12 @@ However, in the case of procedure's, the argument list may be on a different lin
 the item's name.
 
 If warnings are turned on at the
-[command line](https://github.com/cmacmackin/ford/wiki/Command-Line-Options#-w--warn) or in the 
-[project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#warn), then a message
+[command line](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Command-Line-Options#-w--warn) or in the 
+[project file](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#warn), then a message
 will be produced if an item's source code is not successfully extracted.
 #### graph
 Overrides the global graph settings specified in the
-[project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#graph) for
+[project file](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#graph) for
 this particular entity in the code. If set to 'false', it no graphs will be produced on
 its page of documentation and it will not be included in any of the project-wide graphs
 which are displayed on list pages.
