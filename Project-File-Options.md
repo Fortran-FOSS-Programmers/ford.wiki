@@ -15,7 +15,7 @@ page (and not intending to give an example of the meta-data fields supported by 
 >The first blank line ends all meta-data for the document. Therefore, the first line of a document must not be blank. All meta-data is stripped from the document prior to any further processing by Markdown.
 
 Project file options will be overriden by [[Command Line Options]].See
-[./example-project-file.md](https://github.com/cmacmackin/ford/blob/master/example-project-file.md)
+[./example-project-file.md](https://github.com/Fortran-FOSS-Programmers/ford/blob/master/example-project-file.md)
 for a sample project file.
 
 *N.B.!*: Markdown comments must not appear within the meta data section! Typical markdown commenting strategies may be used within the markdown body of the project file, BUT NOT WITHIN THE META-DATA SECTION! After declaring meta-data HTML block comments of the form 
@@ -214,13 +214,13 @@ must be on its own line. Provide only the file-name, not the full path.
 
 File extensions which will be read by FORD for documentation. Each extension
 must be on its own line. These extensions are only for free-form code; see 
-[below](https://github.com/cmacmackin/ford/wiki/Project-File-Options#fixed_extensions) for fixed-form
+[below](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#fixed_extensions) for fixed-form
 extensions. (_default:_ f90, f95, f03, f08, f15, F90, F95, F03, F08, F15)
 
 #### extra\_filetypes
 
 Non-Fortran source files from which documentation should be extracted (see 
-[here](https://github.com/cmacmackin/ford/wiki/Writing-Documentation#non-fortran-source-files)).
+[here](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Writing-Documentation#non-fortran-source-files)).
 Multiple values may be provided, each on its own line. Each entry should consist of the
 extension of the file-type to be documented, a space, and then the character(s) designating
 a comment within such a file. Only single-line comments are supported.
@@ -250,8 +250,8 @@ preprocessor before being analysed by FORD.
 #### fpp_extensions
 
 File extensions which should be preprocessed prior to further analysis. If the extension
-is not specified in [extensions](https://github.com/cmacmackin/ford/wiki/Project-File-Options#extensions)
-or [fixed_extensions](https://github.com/cmacmackin/ford/wiki/Project-File-Options#fixed_extensions)
+is not specified in [extensions](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#extensions)
+or [fixed_extensions](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#fixed_extensions)
 then the file will be assumed to be free-form. (_default:_ F90, F95, F03, F08, F15, F, FOR)
 
 #### macro
@@ -262,13 +262,13 @@ Macros to be provided to the C preprocessor when applying it to source files. Ca
 #### preprocess
 
 If set to 'true', then any files with extensions in 
-[fpp_extensions](https://github.com/cmacmackin/ford/wiki/Project-File-Options#fpp_extensions)
+[fpp_extensions](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#fpp_extensions)
 will be passed through the specified preprocessor, CPP by default. (_default:_ true)
 
 #### preprocessor
 
 The preproccessor command to use on files with extensions in 
-[fpp_extensions](https://github.com/cmacmackin/ford/wiki/Project-File-Options#fpp_extensions). 
+[fpp_extensions](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#fpp_extensions). 
 Can include flags as needed. Macros and include paths specified in the project file will automatically be appended using the CPP interface, which is fairly standard. (_default_: cpp -traditional-cpp -E)
 
 
@@ -345,7 +345,7 @@ choice must be on its own line. If 'none' is present, then nothing will be
 displayed other than the programs, mnodules, and procedures contained within
 source files (i.e. procedures within modules will not be displayed). These
 choice can be overridden for a specific item using the
-[documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#display),
+[documentation meta data](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Documentation-Meta-Data#display),
 and those settings will be inherited by any items they contain.
 (_default:_ 'public' and 'protected')
 
@@ -379,15 +379,15 @@ that Markdown-Extra, CodeHilite, and Meta-Data are loaded by default.
 
 #### print_creation_date
 
-If `true` then will print the date and time of creation, using the specified [date format](https://github.com/cmacmackin/ford/wiki/Project-File-Options#creation_date), in the footer of
+If `true` then will print the date and time of creation, using the specified [date format](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#creation_date), in the footer of
 each page of documentation. (_default_: `false`)
 
 #### proc_internals
 
 If `false` then the local variables, derived types, etc. within public procedures will not be included in documentation. This is equivalent to setting `display: none` in the documentation meta data of each procedure.
 It can be overriden locally in the 
-[documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#proc_internals).
-(_default_: `true`)
+[documentation meta data](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Documentation-Meta-Data#proc_internals).
+(_default_: `false`)
 
 #### revision
 
@@ -418,9 +418,9 @@ The order in which to display entities (variables, procedures, etc.) in the docu
 If set to 'true', then the syntax-highlighted source code will be displayed at the bottom of the
 documentation page for each procedure, program, and derived type. This behaviour can be overridden
 for a given item using the 
-[documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#source).
+[documentation meta data](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Documentation-Meta-Data#source).
 FORD may not be able to extract the source code in all cases; see
-[here](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#source)
+[here](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Documentation-Meta-Data#source)
 for details. Note that this substantially increase run-time. (_default:_ `false`)
 
 #### version
@@ -468,7 +468,7 @@ been used here. (_default_: `false`)
 If set to 'true' then graphs are produced of call trees, dependency
 structures, and inheritance diagrams. This behaviour can be overridden
 for a given item in the code using the
-[documentation meta data](https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data#graph). (_default:_
+[documentation meta data](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Documentation-Meta-Data#graph). (_default:_
 `false`)
 
 #### graph\_maxdepth
