@@ -31,5 +31,6 @@ also be true for earlier versions, but no guarantees are provided.
 - [FaiNumber-Fortran](https://github.com/kevinhng86/faiNumber-Fortran)
   ([Documentation](https://lib.fai.host/fortran/faiNumber/v1/))
 - [GS2](https://bitbucket.org/gyrokinetics/gs2) ([Documentation](https://gyrokinetics.gitlab.io/gs2/))
+- [DBCSR](https://github.com/cp2k/dbcsr) ([Documentation](https://cp2k.github.io/dbcsr/))
 
 If you are using FORD in one of your projects, feel free to add it here.
