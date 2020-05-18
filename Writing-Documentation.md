@@ -123,7 +123,7 @@ and a numbered equation is designated by \\begin{equation} &hellip;
 $ &hellip; $, as there is too much risk that dollar signs used elsewhere will be
 misinterpreted. You can refer back to number equations as you would in a LaTeX
 document. For more details on that feature, see the
-[MathJax Documentation](http://docs.mathjax.org/en/latest/tex.html#automatic-equation-numbering).
+[MathJax Documentation](http://docs.mathjax.org/en/latest/input/tex/eqnumbers.html).
 
 
 ## Special Environments
