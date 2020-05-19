@@ -12,7 +12,7 @@ metadata:
 - __author__: the author of the page (_optional_)
 - __date__: the date the page was written (_optional_)
 
-[Links](https://github.com/cmacmackin/ford/wiki/Writing-Documentation#links) to the 
+[Links](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Writing-Documentation#links) to the 
 documentation can be used in the same was as from within the documentation.
 
 ## Hierarchy
