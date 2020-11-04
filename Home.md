@@ -8,6 +8,8 @@ also be true for earlier versions, but no guarantees are provided.
 
 ## Some Projects Using FORD
 
+- [Fortran Standard Library](https://github.com/fortran-lang/stdlib)
+  ([Documentation](https://stdlib.fortran-lang.org/index.html))
 - [JSON-Fortran](https://github.com/jacobwilliams/json-fortran)
   ([Documentation](http://jacobwilliams.github.io/json-fortran))
 - [FLAP](https://github.com/szaghi/FLAP)
