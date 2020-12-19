@@ -8,10 +8,14 @@ also be true for earlier versions, but no guarantees are provided.
 
 ## Some Projects Using FORD
 
+- [Fortran Package Manager](https://github.com/fortran-lang/fpm)
+  ([Documentation](https://fpm.fortran-lang.org/index.html))
 - [Fortran Standard Library](https://github.com/fortran-lang/stdlib)
   ([Documentation](https://stdlib.fortran-lang.org/index.html))
 - [JSON-Fortran](https://github.com/jacobwilliams/json-fortran)
   ([Documentation](http://jacobwilliams.github.io/json-fortran))
+- [TOML-Fortran](https://github.com/toml-f/toml-f)
+  ([Documentation](http://toml-f.github.io/toml-f))
 - [FLAP](https://github.com/szaghi/FLAP)
   ([Documentation](http://szaghi.github.io/FLAP/index.html))
 - [VTKFortran](https://github.com/szaghi/VTKFortran)
