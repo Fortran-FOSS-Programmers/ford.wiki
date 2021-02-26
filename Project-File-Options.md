@@ -342,7 +342,7 @@ appearance of the output. Evaluated relative to the location of the project file
 How much documentation should be printed. Options are
 'public', 'private', 'protected', or any combination of those three. Each
 choice must be on its own line. If 'none' is present, then nothing will be
-displayed other than the programs, mnodules, and procedures contained within
+displayed other than the programs, modules, and procedures contained within
 source files (i.e. procedures within modules will not be displayed). These
 choice can be overridden for a specific item using the
 [documentation meta data](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Documentation-Meta-Data#display),
