@@ -11,9 +11,11 @@ metadata:
 - __title__: the name of the page (_required_)
 - __author__: the author of the page (_optional_)
 - __date__: the date the page was written (_optional_)
+- __ordered_subpage__: a list of sub-pages to be linked in order in the table of contents (_optional_)
 
 [Links](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Writing-Documentation#links) to the 
 documentation can be used in the same was as from within the documentation.
+
 
 ## Hierarchy
 It is possible to have subpages, nested to an arbitrary level. This is achieved using the directory
@@ -53,6 +55,18 @@ the Markdown files (remembering to make the extension `html` rather than `md`). 
 all non-Markdown files will be copied into the output directory hierarchy, so relative links
 to them (e.g. links to images) can also be relative. Within the documentation, pages will be listed
 in the order of their file names sorted alphabetically.
+
+If you want to have sub-pages included in a certain order, you can specify them with __ordered_subpage__:
+
+```
+title: title of the page
+ordered_subpage: subpage3
+ordered_subpage: subpage1
+```
+
+The subpages can be another markdown file or a folder. If it is a folder it has to contain again an `index.md` file where you can order the sub-sub-pages adding them using __ordered_subpages__ in a similar way.
+
+If some file is not added as __ordered_subpage__ it will be added to the documentation at the end of the corresponding level. If no file is in the list, the standard ordering is used.
 
 ## Example
 An example of how pages are displayed within the documentation FORD produces is given below.
