@@ -61,6 +61,9 @@ The licenses under which the documentation is released. Options are:
 - __opl__: <a rel="license" href="http://opencontent.org/openpub/">Open Publication License</a>
 - __pdl__: <a rel="license" href="http://www.openoffice.org/licenses/PDL.html">Public Documentation License</a>
 - __bsd__: <a rel="license" href="http://www.freebsd.org/copyright/freebsd-doc-license.html">FreeBSD Documentation License</a>
+- __isc__: '<a rel="license" href="https://opensource.org/licenses/ISC">ISC (Internet Systems Consortium) License</a>',
+- __mit__: '<a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>',
+
 
 #### favicon
 
