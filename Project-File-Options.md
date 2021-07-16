@@ -88,6 +88,10 @@ binaries for this project.
 
 The URL of the Github repository for this project.
 
+#### project\_gitlab
+
+The URL of the Gitlab repository for this project.
+
 #### project\_sourceforge
 
 The Sourceforge repository for this project.  
