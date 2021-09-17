@@ -333,9 +333,32 @@ the same as any other docmark.  (_default:_ `|`)
 Settings specifying how to process documentation and what information
 to display in the output.
 
+#### alias
+
+List of aliases in the form `key = replacement`. In the documentation `|key|` can then be used
+as shorthand for `replacement`. For example:
+
+```
+alias: ford = FORD (the Fortran documentation generator)
+       euler = \exp(i \pi) + 1 = 0
+
+
+This code uses |ford|.
+Did you know Euler's identity is $$|euler|$$?
+```
+
+becomes:
+
+```
+This software uses FORD (the Fortran documentation generator).
+Did you know Euler's identity is $$\exp(i \pi) + 1 = 0$$?
+```
+
+Two aliases are pre-defined: `|url|` for the project URL, and `|media|` for the media directory.
+
 #### creation_date
 
-A Python [datetime format](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior) to be 
+A Python [datetime format](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior) to be 
 used if the date and time at which the documentation was generated is printed in the documentation footer.
 (_default_: `%Y-%m-%dT%H:%M:%S.%f%z`)
 
