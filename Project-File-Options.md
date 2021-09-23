@@ -356,6 +356,9 @@ Did you know Euler's identity is $$\exp(i \pi) + 1 = 0$$?
 
 Two aliases are pre-defined: `|url|` for the project URL, and `|media|` for the media directory.
 
+##### Note:
+Aliases can currently only be defined in the project file, and not in individual docstrings
+
 #### creation_date
 
 A Python [datetime format](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior) to be 
