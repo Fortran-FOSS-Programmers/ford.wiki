@@ -15,7 +15,7 @@ page (and not intending to give an example of the meta-data fields supported by 
 >The first blank line ends all meta-data for the document. Therefore, the first line of a document must not be blank. All meta-data is stripped from the document prior to any further processing by Markdown.
 
 Project file options will be overriden by [[Command Line Options]].See
-[./example-project-file.md](https://github.com/Fortran-FOSS-Programmers/ford/blob/master/example-project-file.md)
+[./example/example-project-file.md](https://github.com/Fortran-FOSS-Programmers/ford/blob/master/example/example-project-file.md)
 for a sample project file.
 
 *N.B.!*: Markdown comments must not appear within the meta data section! Typical markdown commenting strategies may be used within the markdown body of the project file, BUT NOT WITHIN THE META-DATA SECTION! After declaring meta-data HTML block comments of the form 
