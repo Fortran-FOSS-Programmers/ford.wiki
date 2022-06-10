@@ -354,7 +354,7 @@ This software uses FORD (the Fortran documentation generator).
 Did you know Euler's identity is $$\exp(i \pi) + 1 = 0$$?
 ```
 
-Two aliases are pre-defined: `|url|` for the project URL, and `|media|` for the media directory.
+Three aliases are pre-defined: `|url|` for the project URL, `|media|` for the media directory and `|page|` for the `page_dir`.
 
 ##### Note:
 Aliases can currently only be defined in the project file, and not in individual docstrings
