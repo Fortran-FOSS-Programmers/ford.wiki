@@ -22,7 +22,7 @@ ordered_subpage: subpage1
 ```
 
 [Links](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Writing-Documentation#links) to the 
-documentation can be used in the same was as from within the documentation.
+source documentation can be used in the same way as from within the documentation.
 
 
 ## Hierarchy
@@ -61,9 +61,12 @@ will have the same names as the original Markdown files, except that the extensi
 pages then relative links can be used as though the links were being made between
 the Markdown files (remembering to make the extension `html` rather than `md`). Note that
 all non-Markdown files will be copied into the output directory hierarchy, so relative links
-to them (e.g. links to images) can also be relative. Within the documentation, pages will be listed
-in the order of their file names sorted alphabetically.
+to them (e.g. links to images) can also be relative. 
+If you want to refer to a page from the documentation in source files you can make use of the `|page|`
+alias to refer to the `page_dir` of the project (prefix the relative links as described above with
+`|page|`.
 
+Within the documentation, pages will be listed in the order of their file names sorted alphabetically.
 If you want to have sub-pages included in a certain order, you can specify them with __ordered_subpage__:
 
 ```
