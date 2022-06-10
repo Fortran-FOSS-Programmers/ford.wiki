@@ -158,10 +158,16 @@ FORD uses my [MD-Environ](https://github.com/cmacmackin/md-environ) extension. T
 `${ENVIRONMENT_VAR}` will be replaced by the contents of environment variable `ENVIRONMENT_VAR`
 if it is defined, or an empty string otherwise.
 
-## Macros
-FORD features two macros to make it easier to provide intradocumentation links. These are `|url|` which gets replaced by the [project URL](https://github.com/cmacmackin/ford/wiki/Project-File-Options#project_url), and `|media|`, which gets replaced by the (absolute) path to the 
-[media directory](https://github.com/cmacmackin/ford/wiki/Project-File-Options#media_dir)
-in the output.
+## Aliases
+FORD allows the use of text macros or aliases to substitute for common snippets, such as URLs. These are handy for internal links in the documentation, such as to the [static pages](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Writing-Pages). There are three predefined macros:
+
+- `|url|`: the [project URL](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#project_url)
+- `|media|`: the (absolute) path to the 
+[media directory](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#media_dir)
+- `|page|`: the [static page directory](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#page_dir)
+
+You can defined additional custom aliases with the [alias](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#alias
+) option.
 
 ## Links
 In addition to conventional Markdown links, FORD provides its own syntax for linking to other
