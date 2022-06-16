@@ -70,7 +70,7 @@ in the opinion of this author, especially with regards to the list of arguments.
 Since version 1.0.0 it is now possible to place documentation before the code
 which it is documenting. To do so, use the `predocmark`, which is set to `>` by default
 (it may be changed in the specify in the meta-data of your 
-[project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options)).
+[project file](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options)).
 In the first line of your preceding documentation, use 
 `!>` rather than the usual `!!`. This can be used on all lines of the
 preceding documentation if desired, but this is not necessary.
@@ -86,14 +86,14 @@ may be changed in the project file meta-data.
 Legacy fixed-form FORTRAN code is now supported, using the 
 [fixed2free](https://github.com/ylikx/fortran-legacy-tools/tree/master/fixed2free) utility. 
 Files with extensions `.f`, `.for`, `.F`, or `.FOR` are interpreted as fixed-form, but these
-settings can be changed in the [project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#fixed_extensions). However, from a stylistic point of view, it is strongly recommended that
+settings can be changed in the [project file](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#fixed_extensions). However, from a stylistic point of view, it is strongly recommended that
 free-form Fortran is used for all new code; this feature has only been added to support legacy
 code.
 
 By default, FORD will preprocess any files with extensions `.F90`, `.F95`, `.F03`, `.F08`, `.F15`,
 `.F`, or `.FOR` prior to parsing them for documentation. This behaviour can
-[be disabled](https://github.com/cmacmackin/ford/wiki/Project-File-Options#preprocess) or 
-[different extensions](https://github.com/cmacmackin/ford/wiki/Project-File-Options#fpp_extensions)
+[be disabled](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#preprocess) or 
+[different extensions](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#fpp_extensions)
 can be specified, if desired. Note that any syntax-highlighted source code which is displayed in
 the output will be shown in its non-preprocessed form. The default preprocessor is CPP
 in legacy mode (the same as used by gfortran), but arbitrary preprocessors may be specified.
@@ -192,7 +192,7 @@ for documenting build scripts or C wrappers.
 
 To use this feature,
 the option `extra_filetypes` should be specified in the 
-[project file](https://github.com/cmacmackin/ford/wiki/Project-File-Options#extra_filetypes). 
+[project file](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#extra_filetypes). 
 It can hold multiple values, each of which
 should be on its own line. Entries consist of the extension for the file-type which FORD is to analyze and the
 comment character(s), separated by a space. FORD only supports single-line comments. An example entry of this
