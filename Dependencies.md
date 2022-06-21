@@ -10,6 +10,6 @@ In addition to the standard Python libraries, the following modules are needed:
 - [graphviz](https://pypi.python.org/pypi/graphviz) (requires the [Graphviz](http://graphviz.org/) binary to be installed as well)
 
 All of these (except the Graphviz binary) can be installed via pip. If
-you [[install FORD|Installation]] itself via pip then the dependencies will be handled
+you [[install FORD|Installation]] itself via pip or spack, the dependencies will be handled
 automatically. Optionally, [LXML](http://lxml.de/) may be installed to improve the speed of
 search database generation.
