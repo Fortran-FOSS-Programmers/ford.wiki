@@ -395,6 +395,10 @@ it would provide a link to the documentation of a module in the project.
 Any extra types of variables which FORD should look for. This can be useful when 
 using, for example, the PETSc library. Each variable type must be on its own line.
 
+#### incl\_src
+
+This flag toggles visibility of the source files in FORD documentation output. If set to `true`, the individual files will be listed and all contents will be shown on a file page. If `false`, procedures will still show the names of the files they are defined in, but there will be no way to access the contents of the file itself. For showing the code definitions for individual procedures, modules, and derived types, see [source](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#source). (_default_: `true`)
+
 #### lower
 
 If `true` then convert all non-string and non-comment source code to lower case prior to
@@ -454,7 +458,7 @@ for a given item using the
 [documentation meta data](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Documentation-Meta-Data#source).
 FORD may not be able to extract the source code in all cases; see
 [here](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Documentation-Meta-Data#source)
-for details. Note that this substantially increase run-time. (_default:_ `false`)
+for details. To hide source files themselves, see [incl_src](https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options#incl_src). Note that this substantially increases run-time. (_default:_ `false`)
 
 #### version
 
