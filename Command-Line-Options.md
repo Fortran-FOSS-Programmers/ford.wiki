@@ -3,7 +3,7 @@ The command-line interface is given below:
 ```
 usage: ford [-h] [-d SRC_DIR] [-p PAGE_DIR] [-o OUTPUT_DIR] [-s CSS]
             [-r REVISION] [--exclude EXCLUDE] [--exclude_dir EXCLUDE_DIR]
-            [-e EXTENSIONS] [-m MACRO] [-w] [--no-search] [-q] [-V] [--debug]
+            [-e EXTENSIONS] [-m MACRO] [-w] [-g] [--no-search] [-q] [-V] [--debug]
             [-I INCLUDE]
             project_file
 ```
