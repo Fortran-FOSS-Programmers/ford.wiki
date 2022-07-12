@@ -66,6 +66,9 @@ Do not print any description of progress.
 Do not create the search feature in the documentation. As creating this is time-consuming,
 it may be useful to turn it off if your project is large.
 
+#### `-g`/`--graph`
+Enable graph generation. This only overrides the value in the project file if the file specifies `graph: false`. If the project file specifies `graph: true`, running FORD without this flag will still generate graphs.
+
 #### `--debug`
 Allows FORD to crash and display a Python backtrace if an error is encountered when parsing a file.
 
