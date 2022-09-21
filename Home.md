@@ -40,5 +40,6 @@ also be true for earlier versions, but no guarantees are provided.
 - [DBCSR](https://github.com/cp2k/dbcsr) ([Documentation](https://cp2k.github.io/dbcsr/))
 - [C81-Interface](https://github.com/cibinjoseph/C81-Interface) ([Documentation](https://cibinjoseph.github.io/C81-Interface/))
 - [naturalFRUIT](https://github.com/cibinjoseph/naturalFRUIT) ([Documentation](https://cibinjoseph.github.io/naturalFRUIT/index.html))
+- [HoneyTools](https://github.com/QcmPlab/HoneyTools) ([Documentation](https://qcmplab.github.io/HoneyTools/))
 
 If you are using FORD in one of your projects, feel free to add it here.
