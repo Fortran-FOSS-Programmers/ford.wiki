@@ -3,7 +3,7 @@ It stands for FORtran Documenter. As you may know, "to ford" refers to
 crossing a river (or other body of water). It does not, in this context, refer
 to any company or individual associated with cars.
 
-Ford was written due to [Doxygen](http://www.stack.nl/~dimitri/doxygen/)'s
+Ford was written due to [Doxygen](https://www.doxygen.nl/)'s
 poor handling of Fortran and the lack of comparable alternatives.
 [ROBODoc](http://rfsber.home.xs4all.nl/Robo/index.html) can't actually extract
 any information from the source code and just about any other automatic
