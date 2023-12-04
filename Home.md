@@ -24,7 +24,7 @@ also be true for earlier versions, but no guarantees are provided.
   ([Documentation](http://jacobwilliams.github.io/bspline-fortran/))
 - [CommonModules](http://github.com/hornekyle/CommonModules)
   ([Documentation](http://hornekyle.github.io/CommonModules))
-- [Aotus](https://apes.osdn.io/pages/aotus)
+- [Aotus](https://github.com/apes-suite/aotus)
   ([Documentation](https://geb.inf.tu-dresden.de/doxy/aotus/))
 - [fBlog](http://sourceforge.net/projects/fortranblog/)
   ([Documentation](http://oceamer.com/~denis/))
