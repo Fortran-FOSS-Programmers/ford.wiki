@@ -41,7 +41,7 @@ also be true for earlier versions, but no guarantees are provided.
 - [C81-Interface](https://github.com/cibinjoseph/C81-Interface) ([Documentation](https://cibinjoseph.github.io/C81-Interface/))
 - [naturalFRUIT](https://github.com/cibinjoseph/naturalFRUIT) ([Documentation](https://cibinjoseph.github.io/naturalFRUIT/index.html))
 - [HoneyTools](https://github.com/QcmPlab/HoneyTools) ([Documentation](https://qcmplab.github.io/HoneyTools/))
-- [NIMROD-AAI](https://gitlab.com/NIMRODteam/open/nimrod-abstract) ([Documentation](https://nimrodteam.gitlab.io/open/nimrod-abstract/index.html))
+- [NIMROD-AAI](https://gitlab.com/NIMRODteam/open/nimrod-aai) ([Documentation](https://nimrodteam.gitlab.io/open/nimrod-aai/index.html))
 - [NECI](https://github.com/ghb24/NECI_STABLE) ([Documentation](https://www2.fkf.mpg.de/alavi/neci/stable/index.html))
 
 If you are using FORD in one of your projects, feel free to add it here.
