@@ -25,7 +25,7 @@ also be true for earlier versions, but no guarantees are provided.
 - [CommonModules](http://github.com/hornekyle/CommonModules)
   ([Documentation](http://hornekyle.github.io/CommonModules))
 - [Aotus](https://github.com/apes-suite/aotus)
-  ([Documentation](https://geb.inf.tu-dresden.de/doxy/aotus/))
+  ([Documentation](https://apes-suite.github.io/aotus))
 - [fBlog](http://sourceforge.net/projects/fortranblog/)
   ([Documentation](http://oceamer.com/~denis/))
 - [CSVIO-f90](http://gitlab.com/jordi.torne/csvio-f90)
