@@ -43,5 +43,7 @@ also be true for earlier versions, but no guarantees are provided.
 - [HoneyTools](https://github.com/QcmPlab/HoneyTools) ([Documentation](https://qcmplab.github.io/HoneyTools/))
 - [NIMROD-AAI](https://gitlab.com/NIMRODteam/open/nimrod-aai) ([Documentation](https://nimrodteam.gitlab.io/open/nimrod-aai/index.html))
 - [NECI](https://github.com/ghb24/NECI_STABLE) ([Documentation](https://www2.fkf.mpg.de/alavi/neci/stable/index.html))
+- [Musubi](https://github.com/apes-suite/musubi)
+  ([Documentation](https://apes-suite.github.io/musubi) uses subprojects with direct links to those)
 
 If you are using FORD in one of your projects, feel free to add it here.
